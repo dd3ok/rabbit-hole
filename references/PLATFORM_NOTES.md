@@ -41,6 +41,8 @@ Load the folder as a file-based skill with ADK's skill loader / SkillToolset pat
 
 Place the folder in the OpenClaw skills directory and test locally before sharing. This package is instruction-only and does not include `scripts/`, which reduces command-injection and dependency risk.
 
+If publishing through ClawHub, confirm licensing with the maintainer first. MIT and MIT-0 are different permissive license postures, and ClawHub publication may place the hosted copy under MIT-0 terms.
+
 ## Hermes Agent
 
 Copy to:
@@ -58,9 +60,16 @@ The package follows the common folder format:
 ```text
 rabbit-hole/
 |-- SKILL.md
+|-- README.md
+|-- LICENSE
 |-- references/
+|-- templates/
 |-- evals/
-\-- LICENSE
+\-- security/
 ```
 
 The `name` matches the folder name, uses lowercase letters and hyphens, and stays under 64 characters. The `description` is under 1024 characters and front-loads trigger terms.
+
+## Cross-vendor packaging notes
+
+The `templates/` directory is intentional because `SKILL.md` references those exact paths. Some clients describe copyable templates as `assets/`; do not add an empty `assets/` directory or rename `templates/` unless making a target-specific package and updating the paths in `SKILL.md`.

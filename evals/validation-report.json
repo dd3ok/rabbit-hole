@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-06-08T11:27:51Z",
+  "generated_at": "2026-06-08T14:13:44Z",
   "report_type": "static_package_shape_check",
   "evals_executed": false,
   "ab_results_available": false,
@@ -20,6 +20,10 @@
     "evals/golden/unfamiliar-api.expected.md",
     "evals/golden/vague-feature-prototype.expected.md",
     "evals/output-quality-evals.json",
+    "evals/results/iteration-001/benchmark.json",
+    "evals/results/iteration-001/notes.md",
+    "evals/results/iteration-001/quality-results.json",
+    "evals/results/iteration-001/trigger-results.json",
     "evals/trigger-eval-queries.json",
     "evals/trigger-matrix.md",
     "evals/validation-report.json",
@@ -30,5 +34,8 @@
     "references/SOURCES.md",
     "security/THREAT_MODEL.md",
     "templates/project-run-recipe.md"
-  ]
+  ],
+  "latest_iteration": "iteration-001",
+  "latest_results_dir": "evals/results/iteration-001",
+  "latest_results_status": "scaffold_not_executed_not_measured"
 }

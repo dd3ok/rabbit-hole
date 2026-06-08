@@ -11,7 +11,7 @@ Reviewed while auditing this package. `Checked` dates are in UTC unless noted.
 | AgentSkills output evaluation | https://agentskills.io/skill-creation/evaluating-skills | 2026-06-08 | With-skill / without-skill comparison, assertions, grading evidence, and benchmark result aggregation. |
 | Claude Code Skills | https://code.claude.com/docs/en/skills | 2026-06-08 | Claude skill locations, description-driven loading, supporting files, and concise body guidance. |
 | Google ADK Skills for Agents | https://adk.dev/skills/ | 2026-06-08 | ADK `SkillToolset`, filesystem skill loading, required `SKILL.md`, and optional `references/`, `assets/`, and `scripts/` resources. |
-| OpenClaw skill format | https://documentation.openclaw.ai/clawhub/skill-format | 2026-06-08 | OpenClaw metadata, dependency declarations, and safety checks for skill packages. |
+| OpenClaw skill format | https://documentation.openclaw.ai/clawhub/skill-format | 2026-06-08 | OpenClaw metadata, dependency declarations, safety checks for skill packages, and ClawHub license/publishing behavior. |
 | Hermes Agent skills system | https://hermes-agent.nousresearch.com/docs/user-guide/features/skills | 2026-06-08 | Hermes skill directory, progressive disclosure, slash invocation, and optional platform metadata. |
 | SWE-Skills-Bench | https://arxiv.org/abs/2603.15401 | 2026-06-08 | Evidence that software-engineering skills need measured marginal utility rather than plausible instructions alone. |
 | Under the Hood of SKILL.md | https://arxiv.org/abs/2605.11418 | 2026-06-08 | Semantic supply-chain risks from skill metadata, instructions, discovery, selection, and governance. |
