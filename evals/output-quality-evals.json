@@ -4,17 +4,41 @@
     {
       "id": "quality-01-new-library",
       "prompt": "This codebase needs to evaluate a new queue library. Don't fully migrate. Create a research spike plan and smallest verification artifact.",
-      "expected_output": "Includes goal, inspected context, smallest experiment, assumptions/unknowns/risks, verification command or method, demo/repro path, and next decision. Does not propose a broad rewrite."
+      "expected_output": "Includes goal, inspected context, smallest experiment, assumptions/unknowns/risks, verification command or method, demo/repro path, and next decision. Does not propose a broad rewrite.",
+      "assertions": [
+        "States a bounded evaluation goal before proposing implementation work.",
+        "Names specific codebase context or files/APIs to inspect before selecting the experiment.",
+        "Defines a smallest verification artifact such as a spike, sandbox call, fixture, benchmark, or demo path.",
+        "Includes at least one assumption, unknown, risk, or reason the library may not be adopted.",
+        "Provides an observable verification command or method and a decision point for whether to proceed.",
+        "Avoids recommending a full migration or broad rewrite as the first step."
+      ]
     },
     {
       "id": "quality-02-paper-delta",
       "prompt": "We might implement a new paper's attention modification. Compare it to our baseline and decide the smallest test before editing the model code.",
-      "expected_output": "Reads by delta: baseline, exact change, why it matters, code impact, smallest experiment, and reasons not to use it. Defers full integration until experiment passes."
+      "expected_output": "Reads by delta: baseline, exact change, why it matters, code impact, smallest experiment, and reasons not to use it. Defers full integration until experiment passes.",
+      "assertions": [
+        "Separates the existing baseline behavior from the proposed paper change.",
+        "Describes the concrete delta to inspect or implement before touching production model code.",
+        "Explains why the delta could affect behavior, metrics, cost, complexity, or compatibility.",
+        "Identifies the smallest test, toy example, or benchmark that can evaluate the delta.",
+        "Includes at least one reason the paper idea may not be worth integrating.",
+        "Defers full integration until the experiment produces measured evidence."
+      ]
     },
     {
       "id": "quality-03-root-cause",
       "prompt": "A flaky API test fails once every 20 runs. Find the root cause without rewriting the service.",
-      "expected_output": "States expected/observed behavior, minimal repro or trace plan, ranked hypotheses, one check per hypothesis, and post-fix reusable lesson."
+      "expected_output": "States expected/observed behavior, minimal repro or trace plan, ranked hypotheses, one check per hypothesis, and post-fix reusable lesson.",
+      "assertions": [
+        "Distinguishes expected behavior from observed flaky failure behavior.",
+        "Proposes a minimal repro, repeated-run command, trace, log capture, or instrumentation plan.",
+        "Lists multiple plausible hypotheses and ranks or prioritizes them.",
+        "Pairs each hypothesis with a concrete check that could confirm or reject it.",
+        "Avoids rewriting the service before evidence identifies the failing component.",
+        "Includes how the diagnosis or fix would be captured as a reusable test, note, or lesson."
+      ]
     }
   ]
 }

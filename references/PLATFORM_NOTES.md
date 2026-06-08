@@ -8,7 +8,7 @@ Copy the folder to one of Codex's skills locations, for example:
 .agents/skills/rabbit-hole/
 ```
 
-Use direct invocation if needed:
+Use direct invocation if needed. This is text to type in a Codex prompt, not a shell command:
 
 ```text
 $rabbit-hole explore this unfamiliar API and produce the smallest verified experiment
@@ -57,10 +57,10 @@ The package follows the common folder format:
 
 ```text
 rabbit-hole/
-├── SKILL.md
-├── references/
-├── evals/
-└── LICENSE
+|-- SKILL.md
+|-- references/
+|-- evals/
+\-- LICENSE
 ```
 
 The `name` matches the folder name, uses lowercase letters and hyphens, and stays under 64 characters. The `description` is under 1024 characters and front-loads trigger terms.

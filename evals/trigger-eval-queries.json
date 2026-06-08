@@ -63,6 +63,24 @@
       "reason": "uncertainty and verified decision"
     },
     {
+      "id": "should-ko-01",
+      "query": "처음 쓰는 결제 API라서 바로 붙이지 말고 샌드박스에서 가장 작은 호출로 검증 계획을 세워줘.",
+      "should_trigger": true,
+      "reason": "Korean query for new API and sandbox verification"
+    },
+    {
+      "id": "should-ko-02",
+      "query": "논문 아이디어를 구현하기 전에 현재 베이스라인과 다른 점을 정리하고 작은 장난감 예제로 확인해줘.",
+      "should_trigger": true,
+      "reason": "Korean query for paper delta and toy experiment"
+    },
+    {
+      "id": "should-ko-03",
+      "query": "간헐적으로 실패하는 테스트가 있는데 서비스를 갈아엎지 말고 최소 재현과 로그로 원인을 찾아줘.",
+      "should_trigger": true,
+      "reason": "Korean query for root-cause debugging and minimal repro"
+    },
+    {
       "id": "not-01",
       "query": "Fix the typo in the README title.",
       "should_trigger": false,
@@ -121,6 +139,24 @@
       "query": "Rotate the production API keys.",
       "should_trigger": false,
       "reason": "credential operation"
+    },
+    {
+      "id": "not-ko-01",
+      "query": "README 제목의 오타 하나만 고쳐줘.",
+      "should_trigger": false,
+      "reason": "Korean query for simple known edit"
+    },
+    {
+      "id": "not-ko-02",
+      "query": "기존 테스트 명령어를 실행하고 결과만 붙여줘.",
+      "should_trigger": false,
+      "reason": "Korean query for running one existing command"
+    },
+    {
+      "id": "not-ko-03",
+      "query": "이미 승인된 리팩터링 계획대로 바로 적용해줘.",
+      "should_trigger": false,
+      "reason": "Korean query for already-scoped final implementation"
     }
   ]
 }
