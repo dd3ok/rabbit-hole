@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-06-08T10:17:57Z",
+  "generated_at": "2026-06-08T10:58:54Z",
   "report_type": "static_package_shape_check",
   "evals_executed": false,
   "ab_results_available": false,
@@ -24,7 +24,7 @@
     "evals/trigger-matrix.md",
     "evals/validation-report.json",
     "references/BEST_PRACTICE_AUDIT.md",
-    "references/HANDOFF_TEMPLATE.md",
+    "templates/HANDOFF_TEMPLATE.md",
     "references/PETERSON_SOURCE_NOTES.md",
     "references/PLATFORM_NOTES.md",
     "references/SOURCES.md",

@@ -89,13 +89,13 @@ After exploration:
 - Avoid unrelated refactors or formatting.
 - Minimize the final diff.
 - Summarize what changed, why, how it was verified, and what risk remains.
-- For a larger handoff, use `references/HANDOFF_TEMPLATE.md`.
+- For a larger handoff, use `templates/HANDOFF_TEMPLATE.md`.
 - If the project has unclear commands, capture them with `templates/project-run-recipe.md`.
 
 ## Package References
 
 Do not load audit, platform, source, or security references during normal task execution.
-Use `references/HANDOFF_TEMPLATE.md` only when producing a larger handoff after exploration.
+Use `templates/HANDOFF_TEMPLATE.md` only when producing a larger handoff after exploration.
 Use `templates/project-run-recipe.md` only when project commands are unclear and need to be captured.
 
 ## Safety

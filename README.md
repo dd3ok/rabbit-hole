@@ -8,7 +8,7 @@ The skill is intentionally instruction-only. It does not bundle executable scrip
 
 - `SKILL.md` - the actual skill to install.
 - `references/BEST_PRACTICE_AUDIT.md` - detailed design audit against current skills guidance.
-- `references/HANDOFF_TEMPLATE.md` - template for moving from exploration to cautious implementation.
+- `templates/HANDOFF_TEMPLATE.md` - template for moving from exploration to cautious implementation.
 - `references/PLATFORM_NOTES.md` - installation notes for major agent clients.
 - `references/PETERSON_SOURCE_NOTES.md` - how the Gabriel Peterson source material was distilled into operational rules.
 - `references/SOURCES.md` - research sources used during the audit.
