@@ -4,6 +4,20 @@ Rabbit Hole is a portable Agent Skills package for technical exploration work: u
 
 The skill is intentionally instruction-only. It does not bundle executable scripts, credentials, network setup, or platform-specific automation. This keeps the blast radius small and makes it portable across OpenAI Codex, Claude Code, Google ADK SkillToolset, OpenClaw, Hermes Agent, and other Agent Skills-compatible clients.
 
+## Install quickstart
+
+Copy the whole `rabbit-hole/` skill folder into your client's skill location. Keep `SKILL.md`, `references/`, and `templates/` together; `SKILL.md` references those paths directly.
+
+Common targets:
+
+- OpenAI Codex: `.agents/skills/rabbit-hole/`; invoke with `$rabbit-hole ...`.
+- Claude Code: `~/.claude/skills/rabbit-hole/` or `.claude/skills/rabbit-hole/`; invoke with `/rabbit-hole ...`.
+- Hermes Agent: `~/.hermes/skills/rabbit-hole/`; invoke with `/rabbit-hole ...`.
+- Google ADK SkillToolset: load the folder as a filesystem skill.
+- OpenClaw: place the folder in the OpenClaw skills directory.
+
+See [Platform Notes](references/PLATFORM_NOTES.md) for client-specific caveats. This package is instruction-only: it includes no scripts, credentials, network setup, install commands, deployment automation, or auto-granted tool permissions.
+
 ## Files
 
 - `SKILL.md` - the actual skill to install.
@@ -19,6 +33,7 @@ The skill is intentionally instruction-only. It does not bundle executable scrip
 - `evals/trigger-matrix.md` - trigger precision/recall recording matrix.
 - `evals/output-quality-evals.json` - output-quality eval seeds.
 - `evals/golden/*.expected.md` - expected-output rubrics for representative tasks.
+- `evals/results/iteration-001/*` - unexecuted eval recording scaffold for the first planned measured run.
 - `LICENSE` - MIT license for this generated package.
 
 ## License

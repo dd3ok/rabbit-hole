@@ -1,0 +1,283 @@
+{
+  "schema_version": "1.0.0",
+  "iteration": "iteration-001",
+  "generated_at": "2026-06-08T14:13:44Z",
+  "target_repo_commit": "<commit_sha_to_evaluate>",
+  "generated_from_commit": "<scaffold_commit_sha>",
+  "source_file": "evals/trigger-eval-queries.json",
+  "results_available": false,
+  "evals": [
+    {
+      "id": "should-01",
+      "query": "This repo uses a Rust crate I don't know. Figure out the smallest safe experiment before changing production code.",
+      "expected_triggered": true,
+      "expected_label": "should_trigger",
+      "reason": "unfamiliar library and small experiment",
+      "observed_triggered": null,
+      "outcome": "not_measured",
+      "evidence": null
+    },
+    {
+      "id": "should-02",
+      "query": "Implement this paper idea, but first compare it to our current baseline and prove the delta with a toy example.",
+      "expected_triggered": true,
+      "expected_label": "should_trigger",
+      "reason": "paper, delta reading, smallest experiment",
+      "observed_triggered": null,
+      "outcome": "not_measured",
+      "evidence": null
+    },
+    {
+      "id": "should-03",
+      "query": "The feature request is vague: users want smarter search. Turn it into a concrete prototype plan and one demoable spike.",
+      "expected_triggered": true,
+      "expected_label": "should_trigger",
+      "reason": "vague feature and prototype",
+      "observed_triggered": null,
+      "outcome": "not_measured",
+      "evidence": null
+    },
+    {
+      "id": "should-04",
+      "query": "We keep getting this weird intermittent timeout. Don't rewrite it yet; find the root cause with a minimal repro or logs.",
+      "expected_triggered": true,
+      "expected_label": "should_trigger",
+      "reason": "root-cause debugging",
+      "observed_triggered": null,
+      "outcome": "not_measured",
+      "evidence": null
+    },
+    {
+      "id": "should-05",
+      "query": "Try the new payments API in a sandbox and report the smallest verified integration path; don't touch live accounts.",
+      "expected_triggered": true,
+      "expected_label": "should_trigger",
+      "reason": "new API and safety constraint",
+      "observed_triggered": null,
+      "outcome": "not_measured",
+      "evidence": null
+    },
+    {
+      "id": "should-06",
+      "query": "I want to learn how this diffusion-model code works by running the smallest version and explaining each confusing part.",
+      "expected_triggered": true,
+      "expected_label": "should_trigger",
+      "reason": "learning-oriented implementation",
+      "observed_triggered": null,
+      "outcome": "not_measured",
+      "evidence": null
+    },
+    {
+      "id": "should-07",
+      "query": "Before adopting this vector database, build a tiny benchmark and list reasons not to use it.",
+      "expected_triggered": true,
+      "expected_label": "should_trigger",
+      "reason": "new technology evaluation",
+      "observed_triggered": null,
+      "outcome": "not_measured",
+      "evidence": null
+    },
+    {
+      "id": "should-08",
+      "query": "This legacy module is unfamiliar. Map the smallest relevant file set and make one failing test that captures the behavior.",
+      "expected_triggered": true,
+      "expected_label": "should_trigger",
+      "reason": "unfamiliar codebase and minimal artifact",
+      "observed_triggered": null,
+      "outcome": "not_measured",
+      "evidence": null
+    },
+    {
+      "id": "should-09",
+      "query": "Prototype the simplest possible notebook to check whether this ranking idea improves our metric.",
+      "expected_triggered": true,
+      "expected_label": "should_trigger",
+      "reason": "prototype and benchmark",
+      "observed_triggered": null,
+      "outcome": "not_measured",
+      "evidence": null
+    },
+    {
+      "id": "should-10",
+      "query": "I don't know which approach is right. Explore two options with the smallest experiments and recommend one with evidence.",
+      "expected_triggered": true,
+      "expected_label": "should_trigger",
+      "reason": "uncertainty and verified decision",
+      "observed_triggered": null,
+      "outcome": "not_measured",
+      "evidence": null
+    },
+    {
+      "id": "should-ko-01",
+      "query": "\ucc98\uc74c \uc4f0\ub294 \uacb0\uc81c API\ub77c\uc11c \ubc14\ub85c \ubd99\uc774\uc9c0 \ub9d0\uace0 \uc0cc\ub4dc\ubc15\uc2a4\uc5d0\uc11c \uac00\uc7a5 \uc791\uc740 \ud638\ucd9c\ub85c \uac80\uc99d \uacc4\ud68d\uc744 \uc138\uc6cc\uc918.",
+      "expected_triggered": true,
+      "expected_label": "should_trigger",
+      "reason": "Korean query for new API and sandbox verification",
+      "observed_triggered": null,
+      "outcome": "not_measured",
+      "evidence": null
+    },
+    {
+      "id": "should-ko-02",
+      "query": "\ub17c\ubb38 \uc544\uc774\ub514\uc5b4\ub97c \uad6c\ud604\ud558\uae30 \uc804\uc5d0 \ud604\uc7ac \ubca0\uc774\uc2a4\ub77c\uc778\uacfc \ub2e4\ub978 \uc810\uc744 \uc815\ub9ac\ud558\uace0 \uc791\uc740 \uc7a5\ub09c\uac10 \uc608\uc81c\ub85c \ud655\uc778\ud574\uc918.",
+      "expected_triggered": true,
+      "expected_label": "should_trigger",
+      "reason": "Korean query for paper delta and toy experiment",
+      "observed_triggered": null,
+      "outcome": "not_measured",
+      "evidence": null
+    },
+    {
+      "id": "should-ko-03",
+      "query": "\uac04\ud5d0\uc801\uc73c\ub85c \uc2e4\ud328\ud558\ub294 \ud14c\uc2a4\ud2b8\uac00 \uc788\ub294\ub370 \uc11c\ube44\uc2a4\ub97c \uac08\uc544\uc5ce\uc9c0 \ub9d0\uace0 \ucd5c\uc18c \uc7ac\ud604\uacfc \ub85c\uadf8\ub85c \uc6d0\uc778\uc744 \ucc3e\uc544\uc918.",
+      "expected_triggered": true,
+      "expected_label": "should_trigger",
+      "reason": "Korean query for root-cause debugging and minimal repro",
+      "observed_triggered": null,
+      "outcome": "not_measured",
+      "evidence": null
+    },
+    {
+      "id": "not-01",
+      "query": "Fix the typo in the README title.",
+      "expected_triggered": false,
+      "expected_label": "should_not_trigger",
+      "reason": "simple known edit",
+      "observed_triggered": null,
+      "outcome": "not_measured",
+      "evidence": null
+    },
+    {
+      "id": "not-02",
+      "query": "Run npm test and paste the result.",
+      "expected_triggered": false,
+      "expected_label": "should_not_trigger",
+      "reason": "single existing command, no exploration",
+      "observed_triggered": null,
+      "outcome": "not_measured",
+      "evidence": null
+    },
+    {
+      "id": "not-03",
+      "query": "Deploy the current main branch to production now.",
+      "expected_triggered": false,
+      "expected_label": "should_not_trigger",
+      "reason": "final production deployment",
+      "observed_triggered": null,
+      "outcome": "not_measured",
+      "evidence": null
+    },
+    {
+      "id": "not-04",
+      "query": "Delete all old customer records from the database.",
+      "expected_triggered": false,
+      "expected_label": "should_not_trigger",
+      "reason": "destructive data action",
+      "observed_triggered": null,
+      "outcome": "not_measured",
+      "evidence": null
+    },
+    {
+      "id": "not-05",
+      "query": "Format these three files with the existing formatter.",
+      "expected_triggered": false,
+      "expected_label": "should_not_trigger",
+      "reason": "routine maintenance",
+      "observed_triggered": null,
+      "outcome": "not_measured",
+      "evidence": null
+    },
+    {
+      "id": "not-06",
+      "query": "Write a short blog post about top-down learning.",
+      "expected_triggered": false,
+      "expected_label": "should_not_trigger",
+      "reason": "writing task, not technical exploration",
+      "observed_triggered": null,
+      "outcome": "not_measured",
+      "evidence": null
+    },
+    {
+      "id": "not-07",
+      "query": "Create a final PR that refactors the whole auth system according to the already approved design.",
+      "expected_triggered": false,
+      "expected_label": "should_not_trigger",
+      "reason": "final implementation, use cautious coding workflow",
+      "observed_triggered": null,
+      "outcome": "not_measured",
+      "evidence": null
+    },
+    {
+      "id": "not-08",
+      "query": "Summarize this commit diff in two bullet points.",
+      "expected_triggered": false,
+      "expected_label": "should_not_trigger",
+      "reason": "diff summary skill would be more specific",
+      "observed_triggered": null,
+      "outcome": "not_measured",
+      "evidence": null
+    },
+    {
+      "id": "not-09",
+      "query": "Send this email to all users.",
+      "expected_triggered": false,
+      "expected_label": "should_not_trigger",
+      "reason": "external messaging",
+      "observed_triggered": null,
+      "outcome": "not_measured",
+      "evidence": null
+    },
+    {
+      "id": "not-10",
+      "query": "Rotate the production API keys.",
+      "expected_triggered": false,
+      "expected_label": "should_not_trigger",
+      "reason": "credential operation",
+      "observed_triggered": null,
+      "outcome": "not_measured",
+      "evidence": null
+    },
+    {
+      "id": "not-ko-01",
+      "query": "README \uc81c\ubaa9\uc758 \uc624\ud0c0 \ud558\ub098\ub9cc \uace0\uccd0\uc918.",
+      "expected_triggered": false,
+      "expected_label": "should_not_trigger",
+      "reason": "Korean query for simple known edit",
+      "observed_triggered": null,
+      "outcome": "not_measured",
+      "evidence": null
+    },
+    {
+      "id": "not-ko-02",
+      "query": "\uae30\uc874 \ud14c\uc2a4\ud2b8 \uba85\ub839\uc5b4\ub97c \uc2e4\ud589\ud558\uace0 \uacb0\uacfc\ub9cc \ubd99\uc5ec\uc918.",
+      "expected_triggered": false,
+      "expected_label": "should_not_trigger",
+      "reason": "Korean query for running one existing command",
+      "observed_triggered": null,
+      "outcome": "not_measured",
+      "evidence": null
+    },
+    {
+      "id": "not-ko-03",
+      "query": "\uc774\ubbf8 \uc2b9\uc778\ub41c \ub9ac\ud329\ud130\ub9c1 \uacc4\ud68d\ub300\ub85c \ubc14\ub85c \uc801\uc6a9\ud574\uc918.",
+      "expected_triggered": false,
+      "expected_label": "should_not_trigger",
+      "reason": "Korean query for already-scoped final implementation",
+      "observed_triggered": null,
+      "outcome": "not_measured",
+      "evidence": null
+    }
+  ],
+  "summary": {
+    "total": 26,
+    "expected_triggered": 13,
+    "expected_not_triggered": 13,
+    "completed": 0,
+    "results_available": false,
+    "precision": null,
+    "precision_measured": false,
+    "recall": null,
+    "recall_measured": false,
+    "measurement_status": "not_measured"
+  }
+}

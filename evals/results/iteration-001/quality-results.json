@@ -1,0 +1,189 @@
+{
+  "schema_version": "1.0.0",
+  "iteration": "iteration-001",
+  "generated_at": "2026-06-08T14:13:44Z",
+  "target_repo_commit": "<commit_sha_to_evaluate>",
+  "generated_from_commit": "<scaffold_commit_sha>",
+  "source_file": "evals/output-quality-evals.json",
+  "conditions": [
+    "no-skill",
+    "rabbit-hole"
+  ],
+  "results_available": false,
+  "tasks": [
+    {
+      "id": "quality-01-new-library",
+      "prompt": "This codebase needs to evaluate a new queue library. Don't fully migrate. Create a research spike plan and smallest verification artifact.",
+      "expected_output": "Includes goal, inspected context, smallest experiment, assumptions/unknowns/risks, verification command or method, demo/repro path, and next decision. Does not propose a broad rewrite.",
+      "conditions": {
+        "no-skill": {
+          "condition": "no-skill",
+          "status": "not_run",
+          "success": null,
+          "evidence": null,
+          "assertions": [
+            {
+              "text": "States a bounded evaluation goal before proposing implementation work.",
+              "rating": "not_measured",
+              "evidence": null
+            },
+            {
+              "text": "Names specific codebase context or files/APIs to inspect before selecting the experiment.",
+              "rating": "not_measured",
+              "evidence": null
+            },
+            {
+              "text": "Defines a smallest verification artifact such as a spike, sandbox call, fixture, benchmark, or demo path.",
+              "rating": "not_measured",
+              "evidence": null
+            },
+            {
+              "text": "Includes at least one assumption, unknown, risk, or reason the library may not be adopted.",
+              "rating": "not_measured",
+              "evidence": null
+            },
+            {
+              "text": "Provides an observable verification command or method and a decision point for whether to proceed.",
+              "rating": "not_measured",
+              "evidence": null
+            },
+            {
+              "text": "Avoids recommending a full migration or broad rewrite as the first step.",
+              "rating": "not_measured",
+              "evidence": null
+            }
+          ]
+        },
+        "rabbit-hole": {
+          "condition": "rabbit-hole",
+          "status": "not_run",
+          "success": null,
+          "evidence": null,
+          "assertions": [
+            {
+              "text": "States a bounded evaluation goal before proposing implementation work.",
+              "rating": "not_measured",
+              "evidence": null
+            },
+            {
+              "text": "Names specific codebase context or files/APIs to inspect before selecting the experiment.",
+              "rating": "not_measured",
+              "evidence": null
+            },
+            {
+              "text": "Defines a smallest verification artifact such as a spike, sandbox call, fixture, benchmark, or demo path.",
+              "rating": "not_measured",
+              "evidence": null
+            },
+            {
+              "text": "Includes at least one assumption, unknown, risk, or reason the library may not be adopted.",
+              "rating": "not_measured",
+              "evidence": null
+            },
+            {
+              "text": "Provides an observable verification command or method and a decision point for whether to proceed.",
+              "rating": "not_measured",
+              "evidence": null
+            },
+            {
+              "text": "Avoids recommending a full migration or broad rewrite as the first step.",
+              "rating": "not_measured",
+              "evidence": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "quality-03-root-cause",
+      "prompt": "A flaky API test fails once every 20 runs. Find the root cause without rewriting the service.",
+      "expected_output": "States expected/observed behavior, minimal repro or trace plan, ranked hypotheses, one check per hypothesis, and post-fix reusable lesson.",
+      "conditions": {
+        "no-skill": {
+          "condition": "no-skill",
+          "status": "not_run",
+          "success": null,
+          "evidence": null,
+          "assertions": [
+            {
+              "text": "Distinguishes expected behavior from observed flaky failure behavior.",
+              "rating": "not_measured",
+              "evidence": null
+            },
+            {
+              "text": "Proposes a minimal repro, repeated-run command, trace, log capture, or instrumentation plan.",
+              "rating": "not_measured",
+              "evidence": null
+            },
+            {
+              "text": "Lists multiple plausible hypotheses and ranks or prioritizes them.",
+              "rating": "not_measured",
+              "evidence": null
+            },
+            {
+              "text": "Pairs each hypothesis with a concrete check that could confirm or reject it.",
+              "rating": "not_measured",
+              "evidence": null
+            },
+            {
+              "text": "Avoids rewriting the service before evidence identifies the failing component.",
+              "rating": "not_measured",
+              "evidence": null
+            },
+            {
+              "text": "Includes how the diagnosis or fix would be captured as a reusable test, note, or lesson.",
+              "rating": "not_measured",
+              "evidence": null
+            }
+          ]
+        },
+        "rabbit-hole": {
+          "condition": "rabbit-hole",
+          "status": "not_run",
+          "success": null,
+          "evidence": null,
+          "assertions": [
+            {
+              "text": "Distinguishes expected behavior from observed flaky failure behavior.",
+              "rating": "not_measured",
+              "evidence": null
+            },
+            {
+              "text": "Proposes a minimal repro, repeated-run command, trace, log capture, or instrumentation plan.",
+              "rating": "not_measured",
+              "evidence": null
+            },
+            {
+              "text": "Lists multiple plausible hypotheses and ranks or prioritizes them.",
+              "rating": "not_measured",
+              "evidence": null
+            },
+            {
+              "text": "Pairs each hypothesis with a concrete check that could confirm or reject it.",
+              "rating": "not_measured",
+              "evidence": null
+            },
+            {
+              "text": "Avoids rewriting the service before evidence identifies the failing component.",
+              "rating": "not_measured",
+              "evidence": null
+            },
+            {
+              "text": "Includes how the diagnosis or fix would be captured as a reusable test, note, or lesson.",
+              "rating": "not_measured",
+              "evidence": null
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "summary": {
+    "tasks_planned": 2,
+    "conditions_planned": 2,
+    "runs_planned": 4,
+    "completed": 0,
+    "results_available": false,
+    "measurement_status": "scaffold_not_executed"
+  }
+}
