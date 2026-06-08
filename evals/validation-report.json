@@ -1,0 +1,20 @@
+{
+  "generated_at": "2026-06-08T06:10:02Z",
+  "name": "rabbit-hole",
+  "name_length": 11,
+  "description_length": 156,
+  "skill_md_lines": 103,
+  "frontmatter_valid_basic_check": true,
+  "instruction_only_no_scripts_dir": true,
+  "files": [
+    "LICENSE",
+    "README.md",
+    "SKILL.md",
+    "evals/output-quality-evals.json",
+    "evals/trigger-eval-queries.json",
+    "references/BEST_PRACTICE_AUDIT.md",
+    "references/PETERSON_SOURCE_NOTES.md",
+    "references/PLATFORM_NOTES.md",
+    "references/SOURCES.md"
+  ]
+}

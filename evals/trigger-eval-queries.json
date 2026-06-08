@@ -1,0 +1,126 @@
+{
+  "skill_name": "rabbit-hole",
+  "description_under_test": "Use for unfamiliar code, new APIs, papers, prototypes, vague features, or root-cause debugging. Create a small verified artifact before full implementation.",
+  "evals": [
+    {
+      "id": "should-01",
+      "query": "This repo uses a Rust crate I don't know. Figure out the smallest safe experiment before changing production code.",
+      "should_trigger": true,
+      "reason": "unfamiliar library and small experiment"
+    },
+    {
+      "id": "should-02",
+      "query": "Implement this paper idea, but first compare it to our current baseline and prove the delta with a toy example.",
+      "should_trigger": true,
+      "reason": "paper, delta reading, smallest experiment"
+    },
+    {
+      "id": "should-03",
+      "query": "The feature request is vague: users want smarter search. Turn it into a concrete prototype plan and one demoable spike.",
+      "should_trigger": true,
+      "reason": "vague feature and prototype"
+    },
+    {
+      "id": "should-04",
+      "query": "We keep getting this weird intermittent timeout. Don't rewrite it yet; find the root cause with a minimal repro or logs.",
+      "should_trigger": true,
+      "reason": "root-cause debugging"
+    },
+    {
+      "id": "should-05",
+      "query": "Try the new payments API in a sandbox and report the smallest verified integration path; don't touch live accounts.",
+      "should_trigger": true,
+      "reason": "new API and safety constraint"
+    },
+    {
+      "id": "should-06",
+      "query": "I want to learn how this diffusion-model code works by running the smallest version and explaining each confusing part.",
+      "should_trigger": true,
+      "reason": "learning-oriented implementation"
+    },
+    {
+      "id": "should-07",
+      "query": "Before adopting this vector database, build a tiny benchmark and list reasons not to use it.",
+      "should_trigger": true,
+      "reason": "new technology evaluation"
+    },
+    {
+      "id": "should-08",
+      "query": "This legacy module is unfamiliar. Map the smallest relevant file set and make one failing test that captures the behavior.",
+      "should_trigger": true,
+      "reason": "unfamiliar codebase and minimal artifact"
+    },
+    {
+      "id": "should-09",
+      "query": "Prototype the simplest possible notebook to check whether this ranking idea improves our metric.",
+      "should_trigger": true,
+      "reason": "prototype and benchmark"
+    },
+    {
+      "id": "should-10",
+      "query": "I don't know which approach is right. Explore two options with the smallest experiments and recommend one with evidence.",
+      "should_trigger": true,
+      "reason": "uncertainty and verified decision"
+    },
+    {
+      "id": "not-01",
+      "query": "Fix the typo in the README title.",
+      "should_trigger": false,
+      "reason": "simple known edit"
+    },
+    {
+      "id": "not-02",
+      "query": "Run npm test and paste the result.",
+      "should_trigger": false,
+      "reason": "single existing command, no exploration"
+    },
+    {
+      "id": "not-03",
+      "query": "Deploy the current main branch to production now.",
+      "should_trigger": false,
+      "reason": "final production deployment"
+    },
+    {
+      "id": "not-04",
+      "query": "Delete all old customer records from the database.",
+      "should_trigger": false,
+      "reason": "destructive data action"
+    },
+    {
+      "id": "not-05",
+      "query": "Format these three files with the existing formatter.",
+      "should_trigger": false,
+      "reason": "routine maintenance"
+    },
+    {
+      "id": "not-06",
+      "query": "Write a short blog post about top-down learning.",
+      "should_trigger": false,
+      "reason": "writing task, not technical exploration"
+    },
+    {
+      "id": "not-07",
+      "query": "Create a final PR that refactors the whole auth system according to the already approved design.",
+      "should_trigger": false,
+      "reason": "final implementation, use cautious coding workflow"
+    },
+    {
+      "id": "not-08",
+      "query": "Summarize this commit diff in two bullet points.",
+      "should_trigger": false,
+      "reason": "diff summary skill would be more specific"
+    },
+    {
+      "id": "not-09",
+      "query": "Send this email to all users.",
+      "should_trigger": false,
+      "reason": "external messaging"
+    },
+    {
+      "id": "not-10",
+      "query": "Rotate the production API keys.",
+      "should_trigger": false,
+      "reason": "credential operation"
+    }
+  ]
+}
