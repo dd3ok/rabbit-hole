@@ -1,9 +1,12 @@
 {
-  "generated_at": "2026-06-08T09:19:43Z",
+  "generated_at": "2026-06-08T10:17:57Z",
+  "report_type": "static_package_shape_check",
+  "evals_executed": false,
+  "ab_results_available": false,
   "name": "rabbit-hole",
   "name_length": 11,
   "description_length": 156,
-  "skill_md_lines": 122,
+  "skill_md_lines": 124,
   "frontmatter_valid_basic_check": true,
   "instruction_only_no_scripts_dir": true,
   "files": [

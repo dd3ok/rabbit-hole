@@ -94,7 +94,9 @@ After exploration:
 
 ## Package References
 
-Audit, platform, and source references are for maintaining, packaging, or revising this skill, not normal task execution.
+Do not load audit, platform, source, or security references during normal task execution.
+Use `references/HANDOFF_TEMPLATE.md` only when producing a larger handoff after exploration.
+Use `templates/project-run-recipe.md` only when project commands are unclear and need to be captured.
 
 ## Safety
 
