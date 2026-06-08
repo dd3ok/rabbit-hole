@@ -26,6 +26,14 @@ Avoid tasks where exploration should not help:
 - obvious one-line bug fix
 - already-scoped refactor with known tests
 
+## Execution Procedure
+
+For each task, run the same prompt once per condition in a fresh workspace or isolated thread with equivalent starting context. Preserve the task prompt, available files, tool permissions, and time budget across conditions.
+
+Without `rabbit-hole`, let the agent proceed under the baseline condition only. With `rabbit-hole`, require the skill to produce a small verified artifact or an explicit reason why one is unnecessary before full implementation.
+
+Record commands, diffs, artifacts, and final answers immediately after each run. Do not fill result cells from expectation, preference, or plausibility; results must be measured from the actual run output.
+
 ## Metrics
 
 Record:
@@ -52,3 +60,4 @@ Record:
 
 Treat `rabbit-hole` as useful only if it improves exploration-heavy tasks without increasing over-triggering on simple tasks. Prefer measured behavior over plausible-sounding instructions.
 
+Grade each row from observed evidence only. Mark uncertain cells as blank or "not measured" instead of inferring success, and compare conditions only after all planned runs for that task have been executed.

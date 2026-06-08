@@ -30,6 +30,10 @@ Turn uncertainty into a small verified artifact before committing to a large imp
 6. Verify with a real signal: run, test, typecheck, lint, build, benchmark, minimal repro, log inspection, or manual demo.
 7. Report the artifact, evidence, remaining risk, and next decision.
 
+## Stop Rule
+
+Stop exploration when one verified artifact answers the success criterion, falsifies the approach, or identifies the next decision. Do not continue for curiosity alone.
+
 ## Gap Filling
 
 - Do not hide uncertainty behind confident prose.
@@ -87,6 +91,10 @@ After exploration:
 - Summarize what changed, why, how it was verified, and what risk remains.
 - For a larger handoff, use `references/HANDOFF_TEMPLATE.md`.
 - If the project has unclear commands, capture them with `templates/project-run-recipe.md`.
+
+## Package References
+
+Audit, platform, and source references are for maintaining, packaging, or revising this skill, not normal task execution.
 
 ## Safety
 

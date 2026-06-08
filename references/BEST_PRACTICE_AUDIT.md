@@ -34,7 +34,7 @@ This is not a final production deployment skill. Its job is narrower: help an ag
 
 ## Why this is meaningfully different from a generic coding skill
 
-A generic coding skill often says “write clean code, test it, avoid overengineering.” That is too broad. This skill targets a specific failure mode: the agent enters an unfamiliar technical area and either hallucinates confidence, overbuilds, or edits too much before it has a working signal.
+A generic coding skill often says "write clean code, test it, avoid overengineering." That is too broad. This skill targets a specific failure mode: the agent enters an unfamiliar technical area and either hallucinates confidence, overbuilds, or edits too much before it has a working signal.
 
 The skill forces a concrete loop:
 
