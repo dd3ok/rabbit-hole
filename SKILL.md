@@ -37,6 +37,14 @@ Turn uncertainty into a small verified artifact before committing to a large imp
 - Use concrete intermediate states: inputs, outputs, shapes, schemas, API requests, logs, and before/after behavior.
 - If an explanation is hard, shrink the problem to a toy example or instrument the code.
 
+## Anti-Rationalization Checks
+
+- Do not claim inspection unless you name what was inspected.
+- Do not claim verification unless you name the command, test, log, repro, benchmark, or manual path.
+- Do not claim root cause until evidence supports it over competing hypotheses.
+- Do not call an artifact minimal if it is too large to review directly.
+- If no real verification was possible, say so and name the weakest assumption.
+
 ## Debugging Pattern
 
 For bugs, always write:
@@ -77,6 +85,8 @@ After exploration:
 - Avoid unrelated refactors or formatting.
 - Minimize the final diff.
 - Summarize what changed, why, how it was verified, and what risk remains.
+- For a larger handoff, use `references/HANDOFF_TEMPLATE.md`.
+- If the project has unclear commands, capture them with `templates/project-run-recipe.md`.
 
 ## Safety
 
@@ -94,6 +104,7 @@ When work completes, provide:
 - Context inspected
 - Artifact or patch
 - Verification result
+- Evidence for any claim of inspection, verification, or root cause
 - Demo path or reproduction steps
 - Remaining risks
 - Next decision

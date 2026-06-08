@@ -8,11 +8,17 @@ The skill is intentionally instruction-only. It does not bundle executable scrip
 
 - `SKILL.md` — the actual skill to install.
 - `references/BEST_PRACTICE_AUDIT.md` — detailed design audit against current skills guidance.
+- `references/HANDOFF_TEMPLATE.md` — template for moving from exploration to cautious implementation.
 - `references/PLATFORM_NOTES.md` — installation notes for major agent clients.
 - `references/PETERSON_SOURCE_NOTES.md` — how the Gabriel Peterson source material was distilled into operational rules.
 - `references/SOURCES.md` — research sources used during the audit.
+- `security/THREAT_MODEL.md` — release-oriented threat model for this instruction-only package.
+- `templates/project-run-recipe.md` — reusable project command discovery template.
+- `evals/ab-eval-protocol.md` — protocol for comparing no-skill and skill-assisted runs.
 - `evals/trigger-eval-queries.json` — should-trigger and should-not-trigger prompts for description testing.
+- `evals/trigger-matrix.md` — trigger precision/recall recording matrix.
 - `evals/output-quality-evals.json` — output-quality eval seeds.
+- `evals/golden/*.expected.md` — expected-output rubrics for representative tasks.
 - `LICENSE` — MIT license for this generated package.
 
 ## Recommended pairing

@@ -1,20 +1,31 @@
 {
-  "generated_at": "2026-06-08T06:10:02Z",
+  "generated_at": "2026-06-08T08:14:31Z",
   "name": "rabbit-hole",
   "name_length": 11,
   "description_length": 156,
-  "skill_md_lines": 103,
+  "skill_md_lines": 114,
   "frontmatter_valid_basic_check": true,
   "instruction_only_no_scripts_dir": true,
   "files": [
     "LICENSE",
     "README.md",
     "SKILL.md",
+    "evals/ab-eval-protocol.md",
+    "evals/golden/paper-delta.expected.md",
+    "evals/golden/root-cause-debugging.expected.md",
+    "evals/golden/simple-edit-should-not-trigger.expected.md",
+    "evals/golden/unfamiliar-api.expected.md",
+    "evals/golden/vague-feature-prototype.expected.md",
     "evals/output-quality-evals.json",
     "evals/trigger-eval-queries.json",
+    "evals/trigger-matrix.md",
+    "evals/validation-report.json",
     "references/BEST_PRACTICE_AUDIT.md",
+    "references/HANDOFF_TEMPLATE.md",
     "references/PETERSON_SOURCE_NOTES.md",
     "references/PLATFORM_NOTES.md",
-    "references/SOURCES.md"
+    "references/SOURCES.md",
+    "security/THREAT_MODEL.md",
+    "templates/project-run-recipe.md"
   ]
 }
