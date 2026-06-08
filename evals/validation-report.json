@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-06-08T14:13:44Z",
+  "generated_at": "2026-06-08T22:55:35Z",
   "report_type": "static_package_shape_check",
   "evals_executed": false,
   "ab_results_available": false,
@@ -10,6 +10,7 @@
   "frontmatter_valid_basic_check": true,
   "instruction_only_no_scripts_dir": true,
   "files": [
+    "CHANGELOG.md",
     "LICENSE",
     "README.md",
     "SKILL.md",

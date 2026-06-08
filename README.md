@@ -4,6 +4,12 @@ Rabbit Hole is a portable Agent Skills package for technical exploration work: u
 
 The skill is intentionally instruction-only. It does not bundle executable scripts, credentials, network setup, or platform-specific automation. This keeps the blast radius small and makes it portable across OpenAI Codex, Claude Code, Google ADK SkillToolset, OpenClaw, Hermes Agent, and other Agent Skills-compatible clients.
 
+## Why Rabbit Hole?
+
+Generic coding guidelines are useful when the implementation path is already known. Rabbit Hole is for the step before that: uncertainty, exploration, and evidence.
+
+Use it to slow down premature implementation when an agent is facing unfamiliar code, a new API, a paper idea, a vague feature, a prototype, or root-cause debugging. The expected output is a small verified artifact and a clear next decision, not a broad rewrite.
+
 ## Install quickstart
 
 Copy the whole `rabbit-hole/` skill folder into your client's skill location. Keep `SKILL.md`, `references/`, and `templates/` together; `SKILL.md` references those paths directly.
@@ -18,8 +24,29 @@ Common targets:
 
 See [Platform Notes](references/PLATFORM_NOTES.md) for client-specific caveats. This package is instruction-only: it includes no scripts, credentials, network setup, install commands, deployment automation, or auto-granted tool permissions.
 
+## Example run
+
+```text
+$rabbit-hole explore this unfamiliar API and produce the smallest verified experiment
+```
+
+Expected behavior:
+
+- Define one observable success criterion.
+- Inspect relevant docs, source, tests, or examples.
+- Build the smallest safe repro, spike, benchmark, fixture, or demo.
+- Verify with a real signal.
+- Report evidence, remaining risk, and the next decision.
+
+## Compatibility
+
+Rabbit Hole is designed for OpenAI Codex, Claude Code, Hermes Agent, Google ADK SkillToolset, OpenClaw, and other Agent Skills-compatible clients. It keeps runtime assumptions minimal by shipping instructions, references, templates, security notes, and eval scaffolds without executable scripts.
+
+For client-specific installation paths and caveats, see [Platform Notes](references/PLATFORM_NOTES.md).
+
 ## Files
 
+- `CHANGELOG.md` - release notes and version status.
 - `SKILL.md` - the actual skill to install.
 - `references/BEST_PRACTICE_AUDIT.md` - detailed design audit against current skills guidance.
 - `templates/HANDOFF_TEMPLATE.md` - template for moving from exploration to cautious implementation.
@@ -35,6 +62,10 @@ See [Platform Notes](references/PLATFORM_NOTES.md) for client-specific caveats. 
 - `evals/golden/*.expected.md` - expected-output rubrics for representative tasks.
 - `evals/results/iteration-001/*` - unexecuted eval recording scaffold for the first planned measured run.
 - `LICENSE` - MIT license for this generated package.
+
+## Versioning
+
+The first public-ready release target is `v0.1.0`. Treat the current eval artifacts as scaffolds only: no target-client A/B eval has been executed yet, and no measured utility claim is available.
 
 ## License
 
