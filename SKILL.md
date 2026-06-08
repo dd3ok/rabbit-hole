@@ -1,7 +1,6 @@
 ---
 name: rabbit-hole
 description: Use for unfamiliar code, new APIs, papers, prototypes, vague features, or root-cause debugging. Create a small verified artifact before full implementation.
-license: MIT
 ---
 
 # Rabbit Hole

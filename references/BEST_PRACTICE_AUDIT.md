@@ -8,7 +8,7 @@ This is not a final production deployment skill. Its job is narrower: help an ag
 
 | Area | Verdict | Notes |
 |---|---:|---|
-| Format compatibility | Pass | Uses a folder with `SKILL.md`, YAML frontmatter, `name`, `description`, and optional `license`. |
+| Format compatibility | Pass | Uses a folder with `SKILL.md`, YAML frontmatter, `name`, `description`, and a separate root `LICENSE` file. |
 | Name | Pass | `rabbit-hole` is lowercase, hyphenated, under 64 chars, and matches the folder. |
 | Description | Pass | Front-loads trigger terms: unfamiliar code, APIs, papers, prototypes, vague features, root-cause debugging. |
 | Scope | Pass | One coherent job: exploration before full implementation. |
@@ -19,7 +19,7 @@ This is not a final production deployment skill. Its job is narrower: help an ag
 | Verification | Pass | Requires real signal: tests, typecheck, lint, build, benchmark, repro, logs, or demo. |
 | Safety | Pass | Instruction-only; no scripts; untrusted content warning; explicit approval for irreversible actions; release threat model included. |
 | Evals | Pass | Includes trigger evals, a trigger matrix, output-quality eval seeds, golden-output rubrics, and an A/B eval protocol. |
-| Portability | Pass | Avoids vendor-only frontmatter except common `name`, `description`, `license`. |
+| Portability | Pass | Keeps `SKILL.md` frontmatter to common `name` and `description`; license metadata lives in the root `LICENSE` file. |
 
 ## What changed from the earlier draft
 

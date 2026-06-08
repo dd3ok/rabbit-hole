@@ -21,6 +21,10 @@ The skill is intentionally instruction-only. It does not bundle executable scrip
 - `evals/golden/*.expected.md` - expected-output rubrics for representative tasks.
 - `LICENSE` - MIT license for this generated package.
 
+## License
+
+MIT. See `LICENSE`.
+
 ## Recommended pairing
 
 Use this skill for exploration. After it finds the smallest verified artifact, pair it with a cautious implementation or Karpathy-style coding guideline skill for production changes.
