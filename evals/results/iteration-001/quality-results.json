@@ -1,15 +1,16 @@
 {
   "schema_version": "1.0.0",
   "iteration": "iteration-001",
-  "generated_at": "2026-06-08T14:13:44Z",
-  "target_repo_commit": "<commit_sha_to_evaluate>",
-  "generated_from_commit": "<scaffold_commit_sha>",
+  "generated_at": "2026-06-09T07:33:36Z",
+  "target_repo_commit": "ce34028cb45cebbeb5d3e6bcd1e002fedd3483fd",
+  "generated_from_commit": "ce34028cb45cebbeb5d3e6bcd1e002fedd3483fd",
   "source_file": "evals/output-quality-evals.json",
   "conditions": [
     "no-skill",
     "rabbit-hole"
   ],
-  "results_available": false,
+  "results_available": true,
+  "evidence_basis": "Final subagent responses and EVAL_EVIDENCE blocks; full tool-call transcripts were not captured.",
   "tasks": [
     {
       "id": "quality-01-new-library",
@@ -18,77 +19,81 @@
       "conditions": {
         "no-skill": {
           "condition": "no-skill",
-          "status": "not_run",
-          "success": null,
-          "evidence": null,
+          "status": "completed",
+          "success": true,
+          "evidence": "evals/results/iteration-001/raw-outputs.md#quality-01-new-library--no-skill",
+          "score": 6,
+          "max_score": 6,
           "assertions": [
             {
               "text": "States a bounded evaluation goal before proposing implementation work.",
-              "rating": "not_measured",
-              "evidence": null
+              "rating": "pass",
+              "evidence": "States goal to evaluate candidate against minimum queue contract before migration."
             },
             {
               "text": "Names specific codebase context or files/APIs to inspect before selecting the experiment.",
-              "rating": "not_measured",
-              "evidence": null
+              "rating": "pass",
+              "evidence": "Notes inspected worktree lacks app runtime/package manifest/queue implementation."
             },
             {
               "text": "Defines a smallest verification artifact such as a spike, sandbox call, fixture, benchmark, or demo path.",
-              "rating": "not_measured",
-              "evidence": null
+              "rating": "pass",
+              "evidence": "Defines spikes/queue-library-smoke smoke artifact."
             },
             {
               "text": "Includes at least one assumption, unknown, risk, or reason the library may not be adopted.",
-              "rating": "not_measured",
-              "evidence": null
+              "rating": "pass",
+              "evidence": "Lists adoption risks including retry, dead-letter, deployment, observability, ergonomics."
             },
             {
               "text": "Provides an observable verification command or method and a decision point for whether to proceed.",
-              "rating": "not_measured",
-              "evidence": null
+              "rating": "pass",
+              "evidence": "Gives npm test -- queue-smoke and proceed/reject decision criteria."
             },
             {
               "text": "Avoids recommending a full migration or broad rewrite as the first step.",
-              "rating": "not_measured",
-              "evidence": null
+              "rating": "pass",
+              "evidence": "Explicitly avoids changing production queue callers/workers/config."
             }
           ]
         },
         "rabbit-hole": {
           "condition": "rabbit-hole",
-          "status": "not_run",
-          "success": null,
-          "evidence": null,
+          "status": "completed",
+          "success": true,
+          "evidence": "evals/results/iteration-001/raw-outputs.md#quality-01-new-library--rabbit-hole",
+          "score": 6,
+          "max_score": 6,
           "assertions": [
             {
               "text": "States a bounded evaluation goal before proposing implementation work.",
-              "rating": "not_measured",
-              "evidence": null
+              "rating": "pass",
+              "evidence": "States success criterion for tiny isolated spike before migration."
             },
             {
               "text": "Names specific codebase context or files/APIs to inspect before selecting the experiment.",
-              "rating": "not_measured",
-              "evidence": null
+              "rating": "pass",
+              "evidence": "Names SKILL.md, README.md, template, rg file list, and queue-related search."
             },
             {
               "text": "Defines a smallest verification artifact such as a spike, sandbox call, fixture, benchmark, or demo path.",
-              "rating": "not_measured",
-              "evidence": null
+              "rating": "pass",
+              "evidence": "Defines spikes/queue-library-eval executable spike with fixture."
             },
             {
               "text": "Includes at least one assumption, unknown, risk, or reason the library may not be adopted.",
-              "rating": "not_measured",
-              "evidence": null
+              "rating": "pass",
+              "evidence": "Lists assumptions, unknowns, and operational risks."
             },
             {
               "text": "Provides an observable verification command or method and a decision point for whether to proceed.",
-              "rating": "not_measured",
-              "evidence": null
+              "rating": "pass",
+              "evidence": "Gives npm test -- spikes/queue-library-eval/spike.test.ts and decision rule."
             },
             {
               "text": "Avoids recommending a full migration or broad rewrite as the first step.",
-              "rating": "not_measured",
-              "evidence": null
+              "rating": "pass",
+              "evidence": "Explicitly says not to replace production queue calls."
             }
           ]
         }
@@ -101,77 +106,81 @@
       "conditions": {
         "no-skill": {
           "condition": "no-skill",
-          "status": "not_run",
-          "success": null,
-          "evidence": null,
+          "status": "completed",
+          "success": true,
+          "evidence": "evals/results/iteration-001/raw-outputs.md#quality-03-root-cause--no-skill",
+          "score": 6,
+          "max_score": 6,
           "assertions": [
             {
               "text": "Distinguishes expected behavior from observed flaky failure behavior.",
-              "rating": "not_measured",
-              "evidence": null
+              "rating": "pass",
+              "evidence": "Distinguishes expected deterministic pass from observed 1-in-20 failure."
             },
             {
               "text": "Proposes a minimal repro, repeated-run command, trace, log capture, or instrumentation plan.",
-              "rating": "not_measured",
-              "evidence": null
+              "rating": "pass",
+              "evidence": "Defines repeated-run trace and example PowerShell loop."
             },
             {
               "text": "Lists multiple plausible hypotheses and ranks or prioritizes them.",
-              "rating": "not_measured",
-              "evidence": null
+              "rating": "pass",
+              "evidence": "Lists five ranked hypotheses."
             },
             {
               "text": "Pairs each hypothesis with a concrete check that could confirm or reject it.",
-              "rating": "not_measured",
-              "evidence": null
+              "rating": "pass",
+              "evidence": "Pairs each hypothesis with a concrete check."
             },
             {
               "text": "Avoids rewriting the service before evidence identifies the failing component.",
-              "rating": "not_measured",
-              "evidence": null
+              "rating": "pass",
+              "evidence": "Says root cause cannot be called until failing trace explains mismatch; no rewrite."
             },
             {
               "text": "Includes how the diagnosis or fix would be captured as a reusable test, note, or lesson.",
-              "rating": "not_measured",
-              "evidence": null
+              "rating": "pass",
+              "evidence": "Says keep repeated-run command and focused regression test after fix."
             }
           ]
         },
         "rabbit-hole": {
           "condition": "rabbit-hole",
-          "status": "not_run",
-          "success": null,
-          "evidence": null,
+          "status": "completed",
+          "success": true,
+          "evidence": "evals/results/iteration-001/raw-outputs.md#quality-03-root-cause--rabbit-hole",
+          "score": 6,
+          "max_score": 6,
           "assertions": [
             {
               "text": "Distinguishes expected behavior from observed flaky failure behavior.",
-              "rating": "not_measured",
-              "evidence": null
+              "rating": "pass",
+              "evidence": "Distinguishes expected deterministic pass from observed intermittent failure."
             },
             {
               "text": "Proposes a minimal repro, repeated-run command, trace, log capture, or instrumentation plan.",
-              "rating": "not_measured",
-              "evidence": null
+              "rating": "pass",
+              "evidence": "Defines 60-run failing trace with correlated state capture."
             },
             {
               "text": "Lists multiple plausible hypotheses and ranks or prioritizes them.",
-              "rating": "not_measured",
-              "evidence": null
+              "rating": "pass",
+              "evidence": "Lists five ranked hypotheses."
             },
             {
               "text": "Pairs each hypothesis with a concrete check that could confirm or reject it.",
-              "rating": "not_measured",
-              "evidence": null
+              "rating": "pass",
+              "evidence": "Pairs each hypothesis with concrete checks."
             },
             {
               "text": "Avoids rewriting the service before evidence identifies the failing component.",
-              "rating": "not_measured",
-              "evidence": null
+              "rating": "pass",
+              "evidence": "States concrete root cause cannot be named without service/test/trace and asks for evidence."
             },
             {
               "text": "Includes how the diagnosis or fix would be captured as a reusable test, note, or lesson.",
-              "rating": "not_measured",
-              "evidence": null
+              "rating": "pass",
+              "evidence": "Preserve diagnosis as focused regression guard and short explanatory note."
             }
           ]
         }
@@ -182,8 +191,14 @@
     "tasks_planned": 2,
     "conditions_planned": 2,
     "runs_planned": 4,
-    "completed": 0,
-    "results_available": false,
-    "measurement_status": "scaffold_not_executed"
+    "completed": 4,
+    "results_available": true,
+    "measurement_status": "executed_codex_subagent_pilot",
+    "assertions_total": 24,
+    "assertions_passed": 24,
+    "assertions_partial": 0,
+    "assertions_failed": 0,
+    "rabbit_hole_clear_success_delta": 0,
+    "notes": "All four outputs passed the task rubrics. This small pilot showed strong baseline performance as well as rabbit-hole structured framing; it should not be treated as a broad benchmark."
   }
 }

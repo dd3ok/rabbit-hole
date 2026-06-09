@@ -4,6 +4,25 @@
 
 No unreleased changes.
 
+## [0.2.0] - 2026-06-09
+
+### Added
+
+- Added executed Codex subagent A/B eval results for iteration-001.
+- Added raw final outputs for the iteration-001 pilot.
+- Added a measured evidence summary to README.
+
+### Changed
+
+- Updated validation reporting from scaffold-only to measured iteration-001 results.
+- Updated iteration-001 benchmark and quality results from `not_run` / `not_measured` placeholders to completed pilot results.
+
+### Known limitations
+
+- Evaluation is a small single-client pilot and should not be treated as a broad benchmark.
+- Full subagent tool-call transcripts were not captured; committed evidence is based on final responses and `EVAL_EVIDENCE` blocks.
+- No executable verification command ran because the repository is the skill package, not the hypothetical queue/API app used in the prompts.
+
 ## [0.1.0] - 2026-06-09
 
 ### Added

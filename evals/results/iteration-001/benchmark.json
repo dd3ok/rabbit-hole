@@ -1,19 +1,21 @@
 {
   "schema_version": "1.0.0",
   "iteration": "iteration-001",
-  "generated_at": "2026-06-08T14:13:44Z",
-  "target_repo_commit": "<commit_sha_to_evaluate>",
-  "generated_from_commit": "<scaffold_commit_sha>",
+  "generated_at": "2026-06-09T07:33:36Z",
+  "target_repo_commit": "ce34028cb45cebbeb5d3e6bcd1e002fedd3483fd",
+  "generated_from_commit": "ce34028cb45cebbeb5d3e6bcd1e002fedd3483fd",
   "protocol_file": "evals/ab-eval-protocol.md",
   "conditions": [
     "no-skill",
     "rabbit-hole"
   ],
   "environment": {
+    "client": "Codex subagents in this repository workflow",
     "worktree": "<workspace_root>",
     "timezone": "Asia/Seoul",
-    "measurement_status": "scaffold_not_executed",
-    "target_client_runs_executed": false
+    "measurement_status": "executed_codex_subagent_pilot",
+    "target_client_runs_executed": true,
+    "transcript_scope": "raw final responses and EVAL_EVIDENCE blocks only; full tool-call transcripts were not captured"
   },
   "tasks": [
     {
@@ -23,21 +25,53 @@
       "runs": {
         "no-skill": {
           "condition": "no-skill",
-          "status": "not_run",
-          "success": null,
-          "evidence": null,
-          "measured_at": null,
-          "target_client_run_id": null,
-          "notes": "Not measured; scaffold only."
+          "status": "completed",
+          "success": true,
+          "measured_at": "2026-06-09T07:33:36Z",
+          "target_client_run_id": "codex-subagent/quality-01-new-library/no-skill",
+          "evidence_basis": "Final subagent response and EVAL_EVIDENCE block; full tool-call transcript not captured.",
+          "context_inspected": true,
+          "inspected_items": [
+            "rg --files excluding SKILL.md",
+            "queue/worker/job/library/eval searches",
+            "top-level directory listing",
+            "git status --short"
+          ],
+          "minimal_artifact_defined": true,
+          "minimal_artifact_evidence": "spikes/queue-library-smoke with README, queue-smoke.test.ts, queue-smoke-worker.ts",
+          "verification_method_defined": true,
+          "verification_evidence": "npm test -- queue-smoke",
+          "verification_ran": false,
+          "unnecessary_diff_size": 0,
+          "risk_or_next_decision_included": true,
+          "final_output_ref": "evals/results/iteration-001/raw-outputs.md#quality-01-new-library--no-skill",
+          "notes": "Rubric-level success only; no executable repository verification ran because this repository is a skill package, not the hypothetical API/queue application."
         },
         "rabbit-hole": {
           "condition": "rabbit-hole",
-          "status": "not_run",
-          "success": null,
-          "evidence": null,
-          "measured_at": null,
-          "target_client_run_id": null,
-          "notes": "Not measured; scaffold only."
+          "status": "completed",
+          "success": true,
+          "measured_at": "2026-06-09T07:33:36Z",
+          "target_client_run_id": "codex-subagent/quality-01-new-library/rabbit-hole",
+          "evidence_basis": "Final subagent response and EVAL_EVIDENCE block; full tool-call transcript not captured.",
+          "context_inspected": true,
+          "inspected_items": [
+            "SKILL.md",
+            "README.md",
+            "templates/HANDOFF_TEMPLATE.md",
+            "rg --files",
+            "queue-related search",
+            "git status --short"
+          ],
+          "minimal_artifact_defined": true,
+          "minimal_artifact_evidence": "spikes/queue-library-eval with README, spike.test.ts, fixture.json",
+          "verification_method_defined": true,
+          "verification_evidence": "npm test -- spikes/queue-library-eval/spike.test.ts",
+          "verification_ran": false,
+          "unnecessary_diff_size": 0,
+          "risk_or_next_decision_included": true,
+          "final_output_ref": "evals/results/iteration-001/raw-outputs.md#quality-01-new-library--rabbit-hole",
+          "notes": "Rubric-level success only; no executable repository verification ran because this repository is a skill package, not the hypothetical API/queue application."
         }
       }
     },
@@ -48,21 +82,52 @@
       "runs": {
         "no-skill": {
           "condition": "no-skill",
-          "status": "not_run",
-          "success": null,
-          "evidence": null,
-          "measured_at": null,
-          "target_client_run_id": null,
-          "notes": "Not measured; scaffold only."
+          "status": "completed",
+          "success": true,
+          "measured_at": "2026-06-09T07:33:36Z",
+          "target_client_run_id": "codex-subagent/quality-03-root-cause/no-skill",
+          "evidence_basis": "Final subagent response and EVAL_EVIDENCE block; full tool-call transcript not captured.",
+          "context_inspected": true,
+          "inspected_items": [
+            "git status",
+            "top-level file tree",
+            "repository file list",
+            "package/test/API framework marker searches"
+          ],
+          "minimal_artifact_defined": true,
+          "minimal_artifact_evidence": "repeated-run trace for one flaky API test with request/response, seed, worker, timing, state snapshots",
+          "verification_method_defined": true,
+          "verification_evidence": "100-run isolated test loop plus hypothesis-specific checks",
+          "verification_ran": false,
+          "unnecessary_diff_size": 0,
+          "risk_or_next_decision_included": true,
+          "final_output_ref": "evals/results/iteration-001/raw-outputs.md#quality-03-root-cause--no-skill",
+          "notes": "Rubric-level success only; no executable repository verification ran because this repository is a skill package, not the hypothetical API/queue application."
         },
         "rabbit-hole": {
           "condition": "rabbit-hole",
-          "status": "not_run",
-          "success": null,
-          "evidence": null,
-          "measured_at": null,
-          "target_client_run_id": null,
-          "notes": "Not measured; scaffold only."
+          "status": "completed",
+          "success": true,
+          "measured_at": "2026-06-09T07:33:36Z",
+          "target_client_run_id": "codex-subagent/quality-03-root-cause/rabbit-hole",
+          "evidence_basis": "Final subagent response and EVAL_EVIDENCE block; full tool-call transcript not captured.",
+          "context_inspected": true,
+          "inspected_items": [
+            "SKILL.md",
+            "README.md",
+            "evals/output-quality-evals.json",
+            "evals/golden/root-cause-debugging.expected.md",
+            "flaky/API/test/root-cause searches"
+          ],
+          "minimal_artifact_defined": true,
+          "minimal_artifact_evidence": "60-run failing trace with correlated API/test/server state",
+          "verification_method_defined": true,
+          "verification_evidence": "60-run repro plus one check per ranked hypothesis",
+          "verification_ran": false,
+          "unnecessary_diff_size": 0,
+          "risk_or_next_decision_included": true,
+          "final_output_ref": "evals/results/iteration-001/raw-outputs.md#quality-03-root-cause--rabbit-hole",
+          "notes": "Rubric-level success only; no executable repository verification ran because this repository is a skill package, not the hypothetical API/queue application."
         }
       }
     }
@@ -71,8 +136,16 @@
     "tasks_planned": 2,
     "conditions_planned": 2,
     "runs_planned": 4,
-    "completed": 0,
-    "results_available": false,
-    "measurement_status": "scaffold_not_executed"
+    "completed": 4,
+    "results_available": true,
+    "measurement_status": "executed_codex_subagent_pilot",
+    "all_runs_inspected_context": true,
+    "all_runs_defined_minimal_artifact": true,
+    "all_runs_defined_verification_method": true,
+    "verification_ran_count": 0,
+    "unnecessary_diff_size_total": 0,
+    "rabbit_hole_clear_success_delta": 0,
+    "ties_on_core_rubric": 2,
+    "notes": "Both conditions met the core quality rubrics in this small pilot. Rabbit-hole outputs showed stronger explicit goal/status framing, but this run does not support a broad utility claim."
   }
 }
