@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-06-09T04:17:34Z",
-  "report_type": "static_package_shape_check",
-  "evals_executed": false,
-  "ab_results_available": false,
+  "generated_at": "2026-06-09T07:33:36Z",
+  "report_type": "package_shape_check_with_eval_iteration",
+  "evals_executed": true,
+  "ab_results_available": true,
   "name": "rabbit-hole",
   "name_length": 11,
   "description_length": 156,
@@ -24,6 +24,7 @@
     "evals/results/iteration-001/benchmark.json",
     "evals/results/iteration-001/notes.md",
     "evals/results/iteration-001/quality-results.json",
+    "evals/results/iteration-001/raw-outputs.md",
     "evals/results/iteration-001/trigger-results.json",
     "evals/trigger-eval-queries.json",
     "evals/trigger-matrix.md",
@@ -38,5 +39,18 @@
   ],
   "latest_iteration": "iteration-001",
   "latest_results_dir": "evals/results/iteration-001",
-  "latest_results_status": "scaffold_not_executed_not_measured"
+  "latest_results_status": "executed_codex_subagent_pilot",
+  "latest_results_summary": {
+    "conditions": [
+      "no-skill",
+      "rabbit-hole"
+    ],
+    "tasks_completed": 2,
+    "runs_completed": 4,
+    "quality_assertions_passed": 24,
+    "quality_assertions_total": 24,
+    "verification_ran_count": 0,
+    "unnecessary_diff_size_total": 0,
+    "broad_benchmark_claim": false
+  }
 }

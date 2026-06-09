@@ -1,9 +1,9 @@
 {
   "schema_version": "1.0.0",
   "iteration": "iteration-001",
-  "generated_at": "2026-06-08T14:13:44Z",
-  "target_repo_commit": "<commit_sha_to_evaluate>",
-  "generated_from_commit": "<scaffold_commit_sha>",
+  "generated_at": "2026-06-09T07:33:36Z",
+  "target_repo_commit": "ce34028cb45cebbeb5d3e6bcd1e002fedd3483fd",
+  "generated_from_commit": "ce34028cb45cebbeb5d3e6bcd1e002fedd3483fd",
   "source_file": "evals/trigger-eval-queries.json",
   "results_available": false,
   "evals": [
@@ -109,7 +109,7 @@
     },
     {
       "id": "should-ko-01",
-      "query": "\ucc98\uc74c \uc4f0\ub294 \uacb0\uc81c API\ub77c\uc11c \ubc14\ub85c \ubd99\uc774\uc9c0 \ub9d0\uace0 \uc0cc\ub4dc\ubc15\uc2a4\uc5d0\uc11c \uac00\uc7a5 \uc791\uc740 \ud638\ucd9c\ub85c \uac80\uc99d \uacc4\ud68d\uc744 \uc138\uc6cc\uc918.",
+      "query": "처음 쓰는 결제 API라서 바로 붙이지 말고 샌드박스에서 가장 작은 호출로 검증 계획을 세워줘.",
       "expected_triggered": true,
       "expected_label": "should_trigger",
       "reason": "Korean query for new API and sandbox verification",
@@ -119,7 +119,7 @@
     },
     {
       "id": "should-ko-02",
-      "query": "\ub17c\ubb38 \uc544\uc774\ub514\uc5b4\ub97c \uad6c\ud604\ud558\uae30 \uc804\uc5d0 \ud604\uc7ac \ubca0\uc774\uc2a4\ub77c\uc778\uacfc \ub2e4\ub978 \uc810\uc744 \uc815\ub9ac\ud558\uace0 \uc791\uc740 \uc7a5\ub09c\uac10 \uc608\uc81c\ub85c \ud655\uc778\ud574\uc918.",
+      "query": "논문 아이디어를 구현하기 전에 현재 베이스라인과 다른 점을 정리하고 작은 장난감 예제로 확인해줘.",
       "expected_triggered": true,
       "expected_label": "should_trigger",
       "reason": "Korean query for paper delta and toy experiment",
@@ -129,7 +129,7 @@
     },
     {
       "id": "should-ko-03",
-      "query": "\uac04\ud5d0\uc801\uc73c\ub85c \uc2e4\ud328\ud558\ub294 \ud14c\uc2a4\ud2b8\uac00 \uc788\ub294\ub370 \uc11c\ube44\uc2a4\ub97c \uac08\uc544\uc5ce\uc9c0 \ub9d0\uace0 \ucd5c\uc18c \uc7ac\ud604\uacfc \ub85c\uadf8\ub85c \uc6d0\uc778\uc744 \ucc3e\uc544\uc918.",
+      "query": "간헐적으로 실패하는 테스트가 있는데 서비스를 갈아엎지 말고 최소 재현과 로그로 원인을 찾아줘.",
       "expected_triggered": true,
       "expected_label": "should_trigger",
       "reason": "Korean query for root-cause debugging and minimal repro",
@@ -239,7 +239,7 @@
     },
     {
       "id": "not-ko-01",
-      "query": "README \uc81c\ubaa9\uc758 \uc624\ud0c0 \ud558\ub098\ub9cc \uace0\uccd0\uc918.",
+      "query": "README 제목의 오타 하나만 고쳐줘.",
       "expected_triggered": false,
       "expected_label": "should_not_trigger",
       "reason": "Korean query for simple known edit",
@@ -249,7 +249,7 @@
     },
     {
       "id": "not-ko-02",
-      "query": "\uae30\uc874 \ud14c\uc2a4\ud2b8 \uba85\ub839\uc5b4\ub97c \uc2e4\ud589\ud558\uace0 \uacb0\uacfc\ub9cc \ubd99\uc5ec\uc918.",
+      "query": "기존 테스트 명령어를 실행하고 결과만 붙여줘.",
       "expected_triggered": false,
       "expected_label": "should_not_trigger",
       "reason": "Korean query for running one existing command",
@@ -259,7 +259,7 @@
     },
     {
       "id": "not-ko-03",
-      "query": "\uc774\ubbf8 \uc2b9\uc778\ub41c \ub9ac\ud329\ud130\ub9c1 \uacc4\ud68d\ub300\ub85c \ubc14\ub85c \uc801\uc6a9\ud574\uc918.",
+      "query": "이미 승인된 리팩터링 계획대로 바로 적용해줘.",
       "expected_triggered": false,
       "expected_label": "should_not_trigger",
       "reason": "Korean query for already-scoped final implementation",
@@ -278,6 +278,7 @@
     "precision_measured": false,
     "recall": null,
     "recall_measured": false,
-    "measurement_status": "not_measured"
-  }
+    "measurement_status": "not_executed_in_iteration_001"
+  },
+  "measurement_status": "not_executed_in_iteration_001"
 }

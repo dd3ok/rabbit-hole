@@ -60,12 +60,25 @@ For client-specific installation paths and caveats, see [Platform Notes](referen
 - `evals/trigger-matrix.md` - trigger precision/recall recording matrix.
 - `evals/output-quality-evals.json` - output-quality eval seeds.
 - `evals/golden/*.expected.md` - expected-output rubrics for representative tasks.
-- `evals/results/iteration-001/*` - unexecuted eval recording scaffold for the first planned measured run.
+- `evals/results/iteration-001/*` - first measured Codex subagent pilot results and raw final outputs.
 - `LICENSE` - MIT license for this generated package.
 
 ## Versioning
 
-The current public release is `v0.1.0`. Treat the current eval artifacts as scaffolds only: no target-client A/B eval has been executed yet, and no measured utility claim is available.
+The current public release is `v0.2.0`.
+
+## Evaluation status
+
+Iteration 001 is a small Codex subagent pilot comparing `no-skill` and `rabbit-hole` on two exploration-heavy output-quality tasks.
+
+Observed result:
+
+- Both conditions inspected context, defined a minimal artifact, and defined a verification method in 2/2 tasks.
+- Rabbit Hole produced stronger explicit goal/status framing and handoff structure in the observed outputs.
+- No executable verification command ran because this repository is the skill package, not the hypothetical queue/API app used in the prompts.
+- No broad benchmark or general utility claim is made from this small pilot.
+
+See `evals/results/iteration-001/`.
 
 ## License
 
