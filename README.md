@@ -66,7 +66,7 @@ For client-specific installation paths and caveats, see [Platform Notes](referen
 
 ## Versioning
 
-The current public release is `v0.3.0`.
+The current public release is `v0.3.1`.
 
 ## Evaluation status
 

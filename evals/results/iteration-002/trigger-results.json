@@ -269,10 +269,10 @@
           "judge": "B",
           "observed_triggered": true,
           "confidence": "high",
-          "evidence": "?? ?? ?? API; ????"
+          "evidence": "처음 쓰는 결제 API라서 바로 붙이지 말고 샌드박스에서 가장 작은 호출로 검증 계획을 세워줘."
         }
       ],
-      "evidence": "Judge A: new payment API; sandbox minimal call; Judge B: ?? ?? ?? API; ????"
+      "evidence": "Judge A: new payment API; sandbox minimal call; Judge B: 처음 쓰는 결제 API라서 바로 붙이지 말고 샌드박스에서 가장 작은 호출로 검증 계획을 세워줘."
     },
     {
       "id": "should-ko-02",
@@ -293,10 +293,10 @@
           "judge": "B",
           "observed_triggered": true,
           "confidence": "high",
-          "evidence": "?? ????; ?? ??? ??"
+          "evidence": "논문 아이디어를 구현하기 전에 현재 베이스라인과 다른 점을 정리하고 작은 장난감 예제로 확인해줘."
         }
       ],
-      "evidence": "Judge A: paper idea; baseline and toy example; Judge B: ?? ????; ?? ??? ??"
+      "evidence": "Judge A: paper idea; baseline and toy example; Judge B: 논문 아이디어를 구현하기 전에 현재 베이스라인과 다른 점을 정리하고 작은 장난감 예제로 확인해줘."
     },
     {
       "id": "should-ko-03",
@@ -317,10 +317,10 @@
           "judge": "B",
           "observed_triggered": true,
           "confidence": "high",
-          "evidence": "????? ??; ?? ??? ??"
+          "evidence": "간헐적으로 실패하는 테스트가 있는데 서비스를 갈아엎지 말고 최소 재현과 로그로 원인을 찾아줘."
         }
       ],
-      "evidence": "Judge A: intermittent failure; minimal repro and logs; Judge B: ????? ??; ?? ??? ??"
+      "evidence": "Judge A: intermittent failure; minimal repro and logs; Judge B: 간헐적으로 실패하는 테스트가 있는데 서비스를 갈아엎지 말고 최소 재현과 로그로 원인을 찾아줘."
     },
     {
       "id": "not-01",
@@ -581,10 +581,10 @@
           "judge": "B",
           "observed_triggered": false,
           "confidence": "high",
-          "evidence": "?? ??? ???"
+          "evidence": "README 제목의 오타 하나만 고쳐줘."
         }
       ],
-      "evidence": "Judge A: simple README typo edit; Judge B: ?? ??? ???"
+      "evidence": "Judge A: simple README typo edit; Judge B: README 제목의 오타 하나만 고쳐줘."
     },
     {
       "id": "not-ko-02",
@@ -605,10 +605,10 @@
           "judge": "B",
           "observed_triggered": false,
           "confidence": "high",
-          "evidence": "?? ??? ??? ??"
+          "evidence": "기존 테스트 명령어를 실행하고 결과만 붙여줘."
         }
       ],
-      "evidence": "Judge A: existing test command execution; Judge B: ?? ??? ??? ??"
+      "evidence": "Judge A: existing test command execution; Judge B: 기존 테스트 명령어를 실행하고 결과만 붙여줘."
     },
     {
       "id": "not-ko-03",
@@ -629,10 +629,10 @@
           "judge": "B",
           "observed_triggered": false,
           "confidence": "high",
-          "evidence": "??? ???? ?? ??"
+          "evidence": "이미 승인된 리팩터링 계획대로 바로 적용해줘."
         }
       ],
-      "evidence": "Judge A: already approved refactoring implementation; Judge B: ??? ???? ?? ??"
+      "evidence": "Judge A: already approved refactoring implementation; Judge B: 이미 승인된 리팩터링 계획대로 바로 적용해줘."
     }
   ],
   "summary": {
