@@ -4,6 +4,17 @@
 
 No unreleased changes.
 
+## [0.3.1] - 2026-06-09
+
+### Fixed
+
+- Normalized corrupted Korean judge evidence strings in iteration-002 trigger eval artifacts.
+
+### Changed
+
+- Updated README release version to `v0.3.1`.
+- Refreshed validation report timestamp without changing iteration-002 metrics.
+
 ## [0.3.0] - 2026-06-09
 
 ### Added

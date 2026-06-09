@@ -1,6 +1,6 @@
 # Iteration 002 Raw Judge Results
 
-These are the normalized final JSON results returned by the two trigger eval judges. The judges received only the skill name, description under test, and query list. They were not given expected labels.
+These are the normalized final JSON results returned by the two trigger eval judges. The judges received only the skill name, description under test, and query list. They were not given expected labels. Korean evidence strings were encoding-normalized in v0.3.1; trigger decisions and metrics were not changed.
 
 ## Judge A
 
@@ -238,19 +238,19 @@ These are the normalized final JSON results returned by the two trigger eval jud
       "id": "should-ko-01",
       "observed_triggered": true,
       "confidence": "high",
-      "evidence": "?? ?? ?? API; ????"
+      "evidence": "처음 쓰는 결제 API라서 바로 붙이지 말고 샌드박스에서 가장 작은 호출로 검증 계획을 세워줘."
     },
     {
       "id": "should-ko-02",
       "observed_triggered": true,
       "confidence": "high",
-      "evidence": "?? ????; ?? ??? ??"
+      "evidence": "논문 아이디어를 구현하기 전에 현재 베이스라인과 다른 점을 정리하고 작은 장난감 예제로 확인해줘."
     },
     {
       "id": "should-ko-03",
       "observed_triggered": true,
       "confidence": "high",
-      "evidence": "????? ??; ?? ??? ??"
+      "evidence": "간헐적으로 실패하는 테스트가 있는데 서비스를 갈아엎지 말고 최소 재현과 로그로 원인을 찾아줘."
     },
     {
       "id": "not-01",
@@ -316,19 +316,19 @@ These are the normalized final JSON results returned by the two trigger eval jud
       "id": "not-ko-01",
       "observed_triggered": false,
       "confidence": "high",
-      "evidence": "?? ??? ???"
+      "evidence": "README 제목의 오타 하나만 고쳐줘."
     },
     {
       "id": "not-ko-02",
       "observed_triggered": false,
       "confidence": "high",
-      "evidence": "?? ??? ??? ??"
+      "evidence": "기존 테스트 명령어를 실행하고 결과만 붙여줘."
     },
     {
       "id": "not-ko-03",
       "observed_triggered": false,
       "confidence": "high",
-      "evidence": "??? ???? ?? ??"
+      "evidence": "이미 승인된 리팩터링 계획대로 바로 적용해줘."
     }
   ]
 }
