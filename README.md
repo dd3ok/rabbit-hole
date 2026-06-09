@@ -65,7 +65,7 @@ For client-specific installation paths and caveats, see [Platform Notes](referen
 
 ## Versioning
 
-The first public-ready release target is `v0.1.0`. Treat the current eval artifacts as scaffolds only: no target-client A/B eval has been executed yet, and no measured utility claim is available.
+The current public release is `v0.1.0`. Treat the current eval artifacts as scaffolds only: no target-client A/B eval has been executed yet, and no measured utility claim is available.
 
 ## License
 

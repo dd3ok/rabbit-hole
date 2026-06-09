@@ -2,16 +2,14 @@
 
 ## [Unreleased]
 
-### Added
+No unreleased changes.
 
-- Prepared release-readiness documentation for README and repository metadata.
-- Added this changelog to make version status explicit before tagging.
-
-## [0.1.0] - Planned
+## [0.1.0] - 2026-06-09
 
 ### Added
 
 - Initial instruction-only `rabbit-hole` Agent Skill package.
+- Release-readiness README sections and changelog.
 - Supports OpenAI Codex, Claude Code, Hermes Agent, Google ADK SkillToolset, OpenClaw, and other Agent Skills-compatible clients.
 - Includes `SKILL.md`, platform notes, Peterson source notes, threat model, handoff templates, trigger evals, output-quality eval seeds, and A/B eval recording scaffolds.
 
