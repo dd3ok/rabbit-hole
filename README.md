@@ -61,24 +61,28 @@ For client-specific installation paths and caveats, see [Platform Notes](referen
 - `evals/output-quality-evals.json` - output-quality eval seeds.
 - `evals/golden/*.expected.md` - expected-output rubrics for representative tasks.
 - `evals/results/iteration-001/*` - first measured Codex subagent pilot results and raw final outputs.
+- `evals/results/iteration-002/*` - measured trigger activation results and raw judge outputs.
 - `LICENSE` - MIT license for this generated package.
 
 ## Versioning
 
-The current public release is `v0.2.0`.
+The current public release is `v0.3.0`.
 
 ## Evaluation status
 
 Iteration 001 is a small Codex subagent pilot comparing `no-skill` and `rabbit-hole` on two exploration-heavy output-quality tasks.
 
-Observed result:
+Iteration 002 is a curated trigger activation eval using two independent Codex subagent judges over 26 should-trigger and should-not-trigger prompts.
+
+Observed results:
 
 - Both conditions inspected context, defined a minimal artifact, and defined a verification method in 2/2 tasks.
 - Rabbit Hole produced stronger explicit goal/status framing and handoff structure in the observed outputs.
+- The trigger eval reached 26/26 judge agreement with precision 1.00 and recall 1.00 on the curated seed set.
 - No executable verification command ran because this repository is the skill package, not the hypothetical queue/API app used in the prompts.
-- No broad benchmark or general utility claim is made from this small pilot.
+- No broad benchmark, production routing, or general utility claim is made from these small evals.
 
-See `evals/results/iteration-001/`.
+See `evals/results/iteration-001/` and `evals/results/iteration-002/`.
 
 ## License
 
