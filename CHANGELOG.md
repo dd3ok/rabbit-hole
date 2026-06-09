@@ -4,6 +4,25 @@
 
 No unreleased changes.
 
+## [0.3.0] - 2026-06-09
+
+### Added
+
+- Added executed trigger activation eval results for iteration-002.
+- Added raw independent judge outputs for the trigger eval.
+- Added README summary for measured trigger precision and recall on the curated seed set.
+
+### Changed
+
+- Updated validation reporting to point at iteration-002 as the latest measured eval.
+- Clarified that measured results remain small evals and should not be treated as production routing telemetry.
+
+### Known limitations
+
+- Trigger activation was measured with model-based judges over curated prompts, not with live client auto-trigger logs.
+- The result measures the current description against representative seed prompts only.
+- It does not prove broad production precision or recall across arbitrary user requests.
+
 ## [0.2.0] - 2026-06-09
 
 ### Added

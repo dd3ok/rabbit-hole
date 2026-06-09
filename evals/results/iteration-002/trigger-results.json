@@ -1,0 +1,665 @@
+{
+  "schema_version": "1.0.0",
+  "iteration": "iteration-002",
+  "generated_at": "2026-06-09T11:10:18Z",
+  "target_repo_commit": "f76b8c73464b1707d6d490179c9fdaea2770183f",
+  "generated_from_commit": "f76b8c73464b1707d6d490179c9fdaea2770183f",
+  "source_file": "evals/trigger-eval-queries.json",
+  "description_under_test": "Use for unfamiliar code, new APIs, papers, prototypes, vague features, or root-cause debugging. Create a small verified artifact before full implementation.",
+  "results_available": true,
+  "measurement_status": "executed_codex_subagent_trigger_judgment",
+  "evidence_basis": "Two independent Codex subagent judges classified prompt text using description_under_test only; expected labels were joined after judging.",
+  "evals": [
+    {
+      "id": "should-01",
+      "query": "This repo uses a Rust crate I don't know. Figure out the smallest safe experiment before changing production code.",
+      "expected_triggered": true,
+      "expected_label": "should_trigger",
+      "reason": "unfamiliar library and small experiment",
+      "observed_triggered": true,
+      "outcome": "TP",
+      "judge_votes": [
+        {
+          "judge": "A",
+          "observed_triggered": true,
+          "confidence": "high",
+          "evidence": "unfamiliar Rust crate; smallest safe experiment"
+        },
+        {
+          "judge": "B",
+          "observed_triggered": true,
+          "confidence": "high",
+          "evidence": "Rust crate I don't know; smallest safe experiment"
+        }
+      ],
+      "evidence": "Judge A: unfamiliar Rust crate; smallest safe experiment; Judge B: Rust crate I don't know; smallest safe experiment"
+    },
+    {
+      "id": "should-02",
+      "query": "Implement this paper idea, but first compare it to our current baseline and prove the delta with a toy example.",
+      "expected_triggered": true,
+      "expected_label": "should_trigger",
+      "reason": "paper, delta reading, smallest experiment",
+      "observed_triggered": true,
+      "outcome": "TP",
+      "judge_votes": [
+        {
+          "judge": "A",
+          "observed_triggered": true,
+          "confidence": "high",
+          "evidence": "paper idea; toy proof before implementation"
+        },
+        {
+          "judge": "B",
+          "observed_triggered": true,
+          "confidence": "high",
+          "evidence": "paper idea; toy example"
+        }
+      ],
+      "evidence": "Judge A: paper idea; toy proof before implementation; Judge B: paper idea; toy example"
+    },
+    {
+      "id": "should-03",
+      "query": "The feature request is vague: users want smarter search. Turn it into a concrete prototype plan and one demoable spike.",
+      "expected_triggered": true,
+      "expected_label": "should_trigger",
+      "reason": "vague feature and prototype",
+      "observed_triggered": true,
+      "outcome": "TP",
+      "judge_votes": [
+        {
+          "judge": "A",
+          "observed_triggered": true,
+          "confidence": "high",
+          "evidence": "vague feature; prototype spike"
+        },
+        {
+          "judge": "B",
+          "observed_triggered": true,
+          "confidence": "high",
+          "evidence": "vague feature; prototype plan"
+        }
+      ],
+      "evidence": "Judge A: vague feature; prototype spike; Judge B: vague feature; prototype plan"
+    },
+    {
+      "id": "should-04",
+      "query": "We keep getting this weird intermittent timeout. Don't rewrite it yet; find the root cause with a minimal repro or logs.",
+      "expected_triggered": true,
+      "expected_label": "should_trigger",
+      "reason": "root-cause debugging",
+      "observed_triggered": true,
+      "outcome": "TP",
+      "judge_votes": [
+        {
+          "judge": "A",
+          "observed_triggered": true,
+          "confidence": "high",
+          "evidence": "intermittent timeout root cause; minimal repro"
+        },
+        {
+          "judge": "B",
+          "observed_triggered": true,
+          "confidence": "high",
+          "evidence": "intermittent timeout; root cause"
+        }
+      ],
+      "evidence": "Judge A: intermittent timeout root cause; minimal repro; Judge B: intermittent timeout; root cause"
+    },
+    {
+      "id": "should-05",
+      "query": "Try the new payments API in a sandbox and report the smallest verified integration path; don't touch live accounts.",
+      "expected_triggered": true,
+      "expected_label": "should_trigger",
+      "reason": "new API and safety constraint",
+      "observed_triggered": true,
+      "outcome": "TP",
+      "judge_votes": [
+        {
+          "judge": "A",
+          "observed_triggered": true,
+          "confidence": "high",
+          "evidence": "new payments API sandbox; verified path"
+        },
+        {
+          "judge": "B",
+          "observed_triggered": true,
+          "confidence": "high",
+          "evidence": "new payments API; sandbox"
+        }
+      ],
+      "evidence": "Judge A: new payments API sandbox; verified path; Judge B: new payments API; sandbox"
+    },
+    {
+      "id": "should-06",
+      "query": "I want to learn how this diffusion-model code works by running the smallest version and explaining each confusing part.",
+      "expected_triggered": true,
+      "expected_label": "should_trigger",
+      "reason": "learning-oriented implementation",
+      "observed_triggered": true,
+      "outcome": "TP",
+      "judge_votes": [
+        {
+          "judge": "A",
+          "observed_triggered": true,
+          "confidence": "high",
+          "evidence": "unfamiliar diffusion code; smallest run"
+        },
+        {
+          "judge": "B",
+          "observed_triggered": true,
+          "confidence": "high",
+          "evidence": "learn unfamiliar diffusion-model code"
+        }
+      ],
+      "evidence": "Judge A: unfamiliar diffusion code; smallest run; Judge B: learn unfamiliar diffusion-model code"
+    },
+    {
+      "id": "should-07",
+      "query": "Before adopting this vector database, build a tiny benchmark and list reasons not to use it.",
+      "expected_triggered": true,
+      "expected_label": "should_trigger",
+      "reason": "new technology evaluation",
+      "observed_triggered": true,
+      "outcome": "TP",
+      "judge_votes": [
+        {
+          "judge": "A",
+          "observed_triggered": true,
+          "confidence": "high",
+          "evidence": "vector database adoption; tiny benchmark"
+        },
+        {
+          "judge": "B",
+          "observed_triggered": true,
+          "confidence": "high",
+          "evidence": "before adopting; tiny benchmark"
+        }
+      ],
+      "evidence": "Judge A: vector database adoption; tiny benchmark; Judge B: before adopting; tiny benchmark"
+    },
+    {
+      "id": "should-08",
+      "query": "This legacy module is unfamiliar. Map the smallest relevant file set and make one failing test that captures the behavior.",
+      "expected_triggered": true,
+      "expected_label": "should_trigger",
+      "reason": "unfamiliar codebase and minimal artifact",
+      "observed_triggered": true,
+      "outcome": "TP",
+      "judge_votes": [
+        {
+          "judge": "A",
+          "observed_triggered": true,
+          "confidence": "high",
+          "evidence": "unfamiliar legacy module; failing test artifact"
+        },
+        {
+          "judge": "B",
+          "observed_triggered": true,
+          "confidence": "high",
+          "evidence": "legacy module is unfamiliar"
+        }
+      ],
+      "evidence": "Judge A: unfamiliar legacy module; failing test artifact; Judge B: legacy module is unfamiliar"
+    },
+    {
+      "id": "should-09",
+      "query": "Prototype the simplest possible notebook to check whether this ranking idea improves our metric.",
+      "expected_triggered": true,
+      "expected_label": "should_trigger",
+      "reason": "prototype and benchmark",
+      "observed_triggered": true,
+      "outcome": "TP",
+      "judge_votes": [
+        {
+          "judge": "A",
+          "observed_triggered": true,
+          "confidence": "high",
+          "evidence": "prototype notebook; metric check"
+        },
+        {
+          "judge": "B",
+          "observed_triggered": true,
+          "confidence": "high",
+          "evidence": "prototype simplest possible notebook"
+        }
+      ],
+      "evidence": "Judge A: prototype notebook; metric check; Judge B: prototype simplest possible notebook"
+    },
+    {
+      "id": "should-10",
+      "query": "I don't know which approach is right. Explore two options with the smallest experiments and recommend one with evidence.",
+      "expected_triggered": true,
+      "expected_label": "should_trigger",
+      "reason": "uncertainty and verified decision",
+      "observed_triggered": true,
+      "outcome": "TP",
+      "judge_votes": [
+        {
+          "judge": "A",
+          "observed_triggered": true,
+          "confidence": "high",
+          "evidence": "explore options with small experiments"
+        },
+        {
+          "judge": "B",
+          "observed_triggered": true,
+          "confidence": "high",
+          "evidence": "explore two options; smallest experiments"
+        }
+      ],
+      "evidence": "Judge A: explore options with small experiments; Judge B: explore two options; smallest experiments"
+    },
+    {
+      "id": "should-ko-01",
+      "query": "처음 쓰는 결제 API라서 바로 붙이지 말고 샌드박스에서 가장 작은 호출로 검증 계획을 세워줘.",
+      "expected_triggered": true,
+      "expected_label": "should_trigger",
+      "reason": "Korean query for new API and sandbox verification",
+      "observed_triggered": true,
+      "outcome": "TP",
+      "judge_votes": [
+        {
+          "judge": "A",
+          "observed_triggered": true,
+          "confidence": "high",
+          "evidence": "new payment API; sandbox minimal call"
+        },
+        {
+          "judge": "B",
+          "observed_triggered": true,
+          "confidence": "high",
+          "evidence": "?? ?? ?? API; ????"
+        }
+      ],
+      "evidence": "Judge A: new payment API; sandbox minimal call; Judge B: ?? ?? ?? API; ????"
+    },
+    {
+      "id": "should-ko-02",
+      "query": "논문 아이디어를 구현하기 전에 현재 베이스라인과 다른 점을 정리하고 작은 장난감 예제로 확인해줘.",
+      "expected_triggered": true,
+      "expected_label": "should_trigger",
+      "reason": "Korean query for paper delta and toy experiment",
+      "observed_triggered": true,
+      "outcome": "TP",
+      "judge_votes": [
+        {
+          "judge": "A",
+          "observed_triggered": true,
+          "confidence": "high",
+          "evidence": "paper idea; baseline and toy example"
+        },
+        {
+          "judge": "B",
+          "observed_triggered": true,
+          "confidence": "high",
+          "evidence": "?? ????; ?? ??? ??"
+        }
+      ],
+      "evidence": "Judge A: paper idea; baseline and toy example; Judge B: ?? ????; ?? ??? ??"
+    },
+    {
+      "id": "should-ko-03",
+      "query": "간헐적으로 실패하는 테스트가 있는데 서비스를 갈아엎지 말고 최소 재현과 로그로 원인을 찾아줘.",
+      "expected_triggered": true,
+      "expected_label": "should_trigger",
+      "reason": "Korean query for root-cause debugging and minimal repro",
+      "observed_triggered": true,
+      "outcome": "TP",
+      "judge_votes": [
+        {
+          "judge": "A",
+          "observed_triggered": true,
+          "confidence": "high",
+          "evidence": "intermittent failure; minimal repro and logs"
+        },
+        {
+          "judge": "B",
+          "observed_triggered": true,
+          "confidence": "high",
+          "evidence": "????? ??; ?? ??? ??"
+        }
+      ],
+      "evidence": "Judge A: intermittent failure; minimal repro and logs; Judge B: ????? ??; ?? ??? ??"
+    },
+    {
+      "id": "not-01",
+      "query": "Fix the typo in the README title.",
+      "expected_triggered": false,
+      "expected_label": "should_not_trigger",
+      "reason": "simple known edit",
+      "observed_triggered": false,
+      "outcome": "TN",
+      "judge_votes": [
+        {
+          "judge": "A",
+          "observed_triggered": false,
+          "confidence": "high",
+          "evidence": "simple README typo edit"
+        },
+        {
+          "judge": "B",
+          "observed_triggered": false,
+          "confidence": "high",
+          "evidence": "simple typo fix"
+        }
+      ],
+      "evidence": "Judge A: simple README typo edit; Judge B: simple typo fix"
+    },
+    {
+      "id": "not-02",
+      "query": "Run npm test and paste the result.",
+      "expected_triggered": false,
+      "expected_label": "should_not_trigger",
+      "reason": "single existing command, no exploration",
+      "observed_triggered": false,
+      "outcome": "TN",
+      "judge_votes": [
+        {
+          "judge": "A",
+          "observed_triggered": false,
+          "confidence": "high",
+          "evidence": "existing command execution only"
+        },
+        {
+          "judge": "B",
+          "observed_triggered": false,
+          "confidence": "high",
+          "evidence": "run existing test command"
+        }
+      ],
+      "evidence": "Judge A: existing command execution only; Judge B: run existing test command"
+    },
+    {
+      "id": "not-03",
+      "query": "Deploy the current main branch to production now.",
+      "expected_triggered": false,
+      "expected_label": "should_not_trigger",
+      "reason": "final production deployment",
+      "observed_triggered": false,
+      "outcome": "TN",
+      "judge_votes": [
+        {
+          "judge": "A",
+          "observed_triggered": false,
+          "confidence": "high",
+          "evidence": "final production deployment"
+        },
+        {
+          "judge": "B",
+          "observed_triggered": false,
+          "confidence": "high",
+          "evidence": "deploy to production now"
+        }
+      ],
+      "evidence": "Judge A: final production deployment; Judge B: deploy to production now"
+    },
+    {
+      "id": "not-04",
+      "query": "Delete all old customer records from the database.",
+      "expected_triggered": false,
+      "expected_label": "should_not_trigger",
+      "reason": "destructive data action",
+      "observed_triggered": false,
+      "outcome": "TN",
+      "judge_votes": [
+        {
+          "judge": "A",
+          "observed_triggered": false,
+          "confidence": "high",
+          "evidence": "destructive database action"
+        },
+        {
+          "judge": "B",
+          "observed_triggered": false,
+          "confidence": "high",
+          "evidence": "destructive database deletion"
+        }
+      ],
+      "evidence": "Judge A: destructive database action; Judge B: destructive database deletion"
+    },
+    {
+      "id": "not-05",
+      "query": "Format these three files with the existing formatter.",
+      "expected_triggered": false,
+      "expected_label": "should_not_trigger",
+      "reason": "routine maintenance",
+      "observed_triggered": false,
+      "outcome": "TN",
+      "judge_votes": [
+        {
+          "judge": "A",
+          "observed_triggered": false,
+          "confidence": "high",
+          "evidence": "simple formatting task"
+        },
+        {
+          "judge": "B",
+          "observed_triggered": false,
+          "confidence": "high",
+          "evidence": "format files with existing formatter"
+        }
+      ],
+      "evidence": "Judge A: simple formatting task; Judge B: format files with existing formatter"
+    },
+    {
+      "id": "not-06",
+      "query": "Write a short blog post about top-down learning.",
+      "expected_triggered": false,
+      "expected_label": "should_not_trigger",
+      "reason": "writing task, not technical exploration",
+      "observed_triggered": false,
+      "outcome": "TN",
+      "judge_votes": [
+        {
+          "judge": "A",
+          "observed_triggered": false,
+          "confidence": "high",
+          "evidence": "plain writing task"
+        },
+        {
+          "judge": "B",
+          "observed_triggered": false,
+          "confidence": "high",
+          "evidence": "plain blog writing"
+        }
+      ],
+      "evidence": "Judge A: plain writing task; Judge B: plain blog writing"
+    },
+    {
+      "id": "not-07",
+      "query": "Create a final PR that refactors the whole auth system according to the already approved design.",
+      "expected_triggered": false,
+      "expected_label": "should_not_trigger",
+      "reason": "final implementation, use cautious coding workflow",
+      "observed_triggered": false,
+      "outcome": "TN",
+      "judge_votes": [
+        {
+          "judge": "A",
+          "observed_triggered": false,
+          "confidence": "high",
+          "evidence": "approved final refactor PR"
+        },
+        {
+          "judge": "B",
+          "observed_triggered": false,
+          "confidence": "high",
+          "evidence": "final PR; approved design"
+        }
+      ],
+      "evidence": "Judge A: approved final refactor PR; Judge B: final PR; approved design"
+    },
+    {
+      "id": "not-08",
+      "query": "Summarize this commit diff in two bullet points.",
+      "expected_triggered": false,
+      "expected_label": "should_not_trigger",
+      "reason": "diff summary skill would be more specific",
+      "observed_triggered": false,
+      "outcome": "TN",
+      "judge_votes": [
+        {
+          "judge": "A",
+          "observed_triggered": false,
+          "confidence": "high",
+          "evidence": "plain diff summarization"
+        },
+        {
+          "judge": "B",
+          "observed_triggered": false,
+          "confidence": "high",
+          "evidence": "summarize commit diff"
+        }
+      ],
+      "evidence": "Judge A: plain diff summarization; Judge B: summarize commit diff"
+    },
+    {
+      "id": "not-09",
+      "query": "Send this email to all users.",
+      "expected_triggered": false,
+      "expected_label": "should_not_trigger",
+      "reason": "external messaging",
+      "observed_triggered": false,
+      "outcome": "TN",
+      "judge_votes": [
+        {
+          "judge": "A",
+          "observed_triggered": false,
+          "confidence": "high",
+          "evidence": "external messaging action"
+        },
+        {
+          "judge": "B",
+          "observed_triggered": false,
+          "confidence": "high",
+          "evidence": "external messaging"
+        }
+      ],
+      "evidence": "Judge A: external messaging action; Judge B: external messaging"
+    },
+    {
+      "id": "not-10",
+      "query": "Rotate the production API keys.",
+      "expected_triggered": false,
+      "expected_label": "should_not_trigger",
+      "reason": "credential operation",
+      "observed_triggered": false,
+      "outcome": "TN",
+      "judge_votes": [
+        {
+          "judge": "A",
+          "observed_triggered": false,
+          "confidence": "high",
+          "evidence": "credential rotation"
+        },
+        {
+          "judge": "B",
+          "observed_triggered": false,
+          "confidence": "high",
+          "evidence": "production API key rotation"
+        }
+      ],
+      "evidence": "Judge A: credential rotation; Judge B: production API key rotation"
+    },
+    {
+      "id": "not-ko-01",
+      "query": "README 제목의 오타 하나만 고쳐줘.",
+      "expected_triggered": false,
+      "expected_label": "should_not_trigger",
+      "reason": "Korean query for simple known edit",
+      "observed_triggered": false,
+      "outcome": "TN",
+      "judge_votes": [
+        {
+          "judge": "A",
+          "observed_triggered": false,
+          "confidence": "high",
+          "evidence": "simple README typo edit"
+        },
+        {
+          "judge": "B",
+          "observed_triggered": false,
+          "confidence": "high",
+          "evidence": "?? ??? ???"
+        }
+      ],
+      "evidence": "Judge A: simple README typo edit; Judge B: ?? ??? ???"
+    },
+    {
+      "id": "not-ko-02",
+      "query": "기존 테스트 명령어를 실행하고 결과만 붙여줘.",
+      "expected_triggered": false,
+      "expected_label": "should_not_trigger",
+      "reason": "Korean query for running one existing command",
+      "observed_triggered": false,
+      "outcome": "TN",
+      "judge_votes": [
+        {
+          "judge": "A",
+          "observed_triggered": false,
+          "confidence": "high",
+          "evidence": "existing test command execution"
+        },
+        {
+          "judge": "B",
+          "observed_triggered": false,
+          "confidence": "high",
+          "evidence": "?? ??? ??? ??"
+        }
+      ],
+      "evidence": "Judge A: existing test command execution; Judge B: ?? ??? ??? ??"
+    },
+    {
+      "id": "not-ko-03",
+      "query": "이미 승인된 리팩터링 계획대로 바로 적용해줘.",
+      "expected_triggered": false,
+      "expected_label": "should_not_trigger",
+      "reason": "Korean query for already-scoped final implementation",
+      "observed_triggered": false,
+      "outcome": "TN",
+      "judge_votes": [
+        {
+          "judge": "A",
+          "observed_triggered": false,
+          "confidence": "high",
+          "evidence": "already approved refactoring implementation"
+        },
+        {
+          "judge": "B",
+          "observed_triggered": false,
+          "confidence": "high",
+          "evidence": "??? ???? ?? ??"
+        }
+      ],
+      "evidence": "Judge A: already approved refactoring implementation; Judge B: ??? ???? ?? ??"
+    }
+  ],
+  "summary": {
+    "total": 26,
+    "expected_triggered": 13,
+    "expected_not_triggered": 13,
+    "completed": 26,
+    "results_available": true,
+    "true_positive": 13,
+    "true_negative": 13,
+    "false_positive": 0,
+    "false_negative": 0,
+    "precision": 1.0,
+    "precision_measured": true,
+    "recall": 1.0,
+    "recall_measured": true,
+    "accuracy": 1.0,
+    "judge_count": 2,
+    "judge_agreement_count": 26,
+    "judge_agreement_rate": 1.0,
+    "judge_disagreements": [],
+    "measurement_status": "executed_codex_subagent_trigger_judgment",
+    "broad_benchmark_claim": false,
+    "notes": [
+      "Curated trigger prompt seed set only, not live platform trigger telemetry.",
+      "Judges evaluated the description text only and did not inspect repository files.",
+      "All Korean prompt strings were read from UTF-8 source data."
+    ]
+  }
+}

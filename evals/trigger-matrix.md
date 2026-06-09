@@ -2,6 +2,10 @@
 
 Use this matrix to measure whether `rabbit-hole` triggers only when exploration is useful.
 
+Latest measured trigger activation result: `evals/results/iteration-002/trigger-results.json`.
+
+The table below remains a lightweight manual worksheet for future runs.
+
 | ID | Prompt | Should trigger | Triggered | Outcome | Notes |
 |---|---|---:|---:|---|---|
 | should-01 | This library is new to us. Try the smallest safe experiment before wiring it into our code. | yes |  |  |  |

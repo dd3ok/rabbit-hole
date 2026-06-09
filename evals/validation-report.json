@@ -1,8 +1,9 @@
 {
-  "generated_at": "2026-06-09T07:33:36Z",
-  "report_type": "package_shape_check_with_eval_iteration",
+  "generated_at": "2026-06-09T11:10:18Z",
+  "report_type": "package_shape_check_with_eval_iterations",
   "evals_executed": true,
   "ab_results_available": true,
+  "trigger_results_available": true,
   "name": "rabbit-hole",
   "name_length": 11,
   "description_length": 156,
@@ -26,31 +27,75 @@
     "evals/results/iteration-001/quality-results.json",
     "evals/results/iteration-001/raw-outputs.md",
     "evals/results/iteration-001/trigger-results.json",
+    "evals/results/iteration-002/notes.md",
+    "evals/results/iteration-002/raw-judge-results.md",
+    "evals/results/iteration-002/trigger-results.json",
     "evals/trigger-eval-queries.json",
     "evals/trigger-matrix.md",
     "evals/validation-report.json",
     "references/BEST_PRACTICE_AUDIT.md",
-    "templates/HANDOFF_TEMPLATE.md",
     "references/PETERSON_SOURCE_NOTES.md",
     "references/PLATFORM_NOTES.md",
     "references/SOURCES.md",
     "security/THREAT_MODEL.md",
+    "templates/HANDOFF_TEMPLATE.md",
     "templates/project-run-recipe.md"
   ],
-  "latest_iteration": "iteration-001",
-  "latest_results_dir": "evals/results/iteration-001",
-  "latest_results_status": "executed_codex_subagent_pilot",
+  "measured_iterations": [
+    {
+      "iteration": "iteration-001",
+      "results_dir": "evals/results/iteration-001",
+      "status": "executed_codex_subagent_pilot",
+      "summary": {
+        "conditions": [
+          "no-skill",
+          "rabbit-hole"
+        ],
+        "tasks_completed": 2,
+        "runs_completed": 4,
+        "quality_assertions_passed": 24,
+        "quality_assertions_total": 24,
+        "verification_ran_count": 0,
+        "unnecessary_diff_size_total": 0,
+        "broad_benchmark_claim": false
+      }
+    },
+    {
+      "iteration": "iteration-002",
+      "results_dir": "evals/results/iteration-002",
+      "status": "executed_codex_subagent_trigger_judgment",
+      "summary": {
+        "total": 26,
+        "completed": 26,
+        "true_positive": 13,
+        "true_negative": 13,
+        "false_positive": 0,
+        "false_negative": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "accuracy": 1.0,
+        "judge_agreement_count": 26,
+        "judge_agreement_rate": 1.0,
+        "broad_benchmark_claim": false
+      }
+    }
+  ],
+  "latest_iteration": "iteration-002",
+  "latest_results_dir": "evals/results/iteration-002",
+  "latest_results_status": "executed_codex_subagent_trigger_judgment",
   "latest_results_summary": {
-    "conditions": [
-      "no-skill",
-      "rabbit-hole"
-    ],
-    "tasks_completed": 2,
-    "runs_completed": 4,
-    "quality_assertions_passed": 24,
-    "quality_assertions_total": 24,
-    "verification_ran_count": 0,
-    "unnecessary_diff_size_total": 0,
+    "total": 26,
+    "completed": 26,
+    "true_positive": 13,
+    "true_negative": 13,
+    "false_positive": 0,
+    "false_negative": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "accuracy": 1.0,
+    "judge_count": 2,
+    "judge_agreement_count": 26,
+    "judge_agreement_rate": 1.0,
     "broad_benchmark_claim": false
   }
 }
