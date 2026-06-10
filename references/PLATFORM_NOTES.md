@@ -55,7 +55,16 @@ Hermes can load it as an on-demand skill. If used heavily, let Hermes' curator o
 
 ## Generic Agent Skills-compatible clients
 
-The package follows the common folder format:
+Use the runtime profile when the client indexes or uploads the whole skill folder into model-accessible context:
+
+```text
+rabbit-hole/
+|-- SKILL.md
+|-- LICENSE
+\-- templates/
+```
+
+Use the full source/evidence package when you need local audit notes, platform notes, release history, security notes, or eval rerun material:
 
 ```text
 rabbit-hole/
@@ -68,8 +77,12 @@ rabbit-hole/
 \-- security/
 ```
 
+Do not treat the runtime profile as evidence deletion. It is an install profile for normal task execution. The source repository and release artifacts keep the full evidence trail.
+
 The `name` matches the folder name, uses lowercase letters and hyphens, and stays under 64 characters. The `description` is under 1024 characters and front-loads trigger terms.
 
 ## Cross-vendor packaging notes
 
 The `templates/` directory is intentional because `SKILL.md` references those exact paths. Some clients describe copyable templates as `assets/`; do not add an empty `assets/` directory or rename `templates/` unless making a target-specific package and updating the paths in `SKILL.md`.
+
+Keep `evals/`, `references/`, `security/`, and `CHANGELOG.md` out of runtime-only bundles unless the target client needs local audit or rerun material. They are source/evidence files, not normal execution instructions.

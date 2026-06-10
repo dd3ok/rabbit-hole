@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-06-09T12:52:21Z",
+  "generated_at": "2026-06-10T03:53:06Z",
   "report_type": "package_shape_check_with_eval_iterations",
   "evals_executed": true,
   "ab_results_available": true,
@@ -97,5 +97,12 @@
     "judge_agreement_count": 26,
     "judge_agreement_rate": 1.0,
     "broad_benchmark_claim": false
+  },
+  "current_change_eval_status": {
+    "evals_rerun": false,
+    "metrics_changed": false,
+    "carried_forward_from": "iteration-002",
+    "rerun_reason": "Documentation-only cost-profile and eval-protocol guidance; no SKILL.md runtime behavior, frontmatter description, templates, eval prompts, rubrics, or recorded results changed.",
+    "claim_scope": "Latest measured iteration-002 metrics are carried forward unchanged; this validation refresh does not claim a new precision/recall run."
   }
 }

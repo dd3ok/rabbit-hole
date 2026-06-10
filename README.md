@@ -12,7 +12,18 @@ Use it to slow down premature implementation when an agent is facing unfamiliar 
 
 ## Install quickstart
 
-Copy the whole `rabbit-hole/` skill folder into your client's skill location. Keep `SKILL.md`, `references/`, and `templates/` together; `SKILL.md` references those paths directly.
+For the lowest runtime context cost, install the runtime profile:
+
+```text
+rabbit-hole/
+|-- SKILL.md
+|-- LICENSE
+\-- templates/
+```
+
+`SKILL.md` is the behavior contract. `templates/` is only loaded for larger handoffs or unclear project commands. `LICENSE` is included for distribution clarity.
+
+Keep `evals/`, `references/`, `security/`, `CHANGELOG.md`, and the full README in the source/evidence package unless you need local audit, release, or rerun material inside the installed skill folder. Normal task execution should not load those files.
 
 Common targets:
 
@@ -40,21 +51,27 @@ Expected behavior:
 
 ## Compatibility
 
-Rabbit Hole is designed for OpenAI Codex, Claude Code, Hermes Agent, Google ADK SkillToolset, OpenClaw, and other Agent Skills-compatible clients. It keeps runtime assumptions minimal by shipping instructions, references, templates, security notes, and eval scaffolds without executable scripts.
+Rabbit Hole is designed for OpenAI Codex, Claude Code, Hermes Agent, Google ADK SkillToolset, OpenClaw, and other Agent Skills-compatible clients. Its runtime profile keeps assumptions minimal by shipping instructions and referenced templates without executable scripts. The full source/evidence package additionally keeps references, security notes, and eval artifacts for audit and reruns.
 
 For client-specific installation paths and caveats, see [Platform Notes](references/PLATFORM_NOTES.md).
 
 ## Files
 
-- `CHANGELOG.md` - release notes and version status.
+Runtime profile:
+
 - `SKILL.md` - the actual skill to install.
-- `references/BEST_PRACTICE_AUDIT.md` - detailed design audit against current skills guidance.
 - `templates/HANDOFF_TEMPLATE.md` - template for moving from exploration to cautious implementation.
+- `templates/project-run-recipe.md` - reusable project command discovery template.
+- `LICENSE` - MIT license for this generated package.
+
+Source/evidence package:
+
+- `CHANGELOG.md` - release notes and version status.
+- `references/BEST_PRACTICE_AUDIT.md` - detailed design audit against current skills guidance.
 - `references/PLATFORM_NOTES.md` - installation notes for major agent clients.
 - `references/PETERSON_SOURCE_NOTES.md` - how the Gabriel Peterson source material was distilled into operational rules.
 - `references/SOURCES.md` - research sources used during the audit.
 - `security/THREAT_MODEL.md` - release-oriented threat model for this instruction-only package.
-- `templates/project-run-recipe.md` - reusable project command discovery template.
 - `evals/ab-eval-protocol.md` - protocol for comparing no-skill and skill-assisted runs.
 - `evals/trigger-eval-queries.json` - should-trigger and should-not-trigger prompts for description testing.
 - `evals/trigger-matrix.md` - trigger precision/recall recording matrix.
@@ -62,7 +79,6 @@ For client-specific installation paths and caveats, see [Platform Notes](referen
 - `evals/golden/*.expected.md` - expected-output rubrics for representative tasks.
 - `evals/results/iteration-001/*` - first measured Codex subagent pilot results and raw final outputs.
 - `evals/results/iteration-002/*` - measured trigger activation results and raw judge outputs.
-- `LICENSE` - MIT license for this generated package.
 
 ## Versioning
 
