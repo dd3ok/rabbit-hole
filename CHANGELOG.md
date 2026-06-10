@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+No unreleased changes.
+
+## [0.3.2] - 2026-06-10
+
 ### Added
 
 - Documented runtime install and source/evidence package profiles to reduce model-accessible context without changing skill behavior.

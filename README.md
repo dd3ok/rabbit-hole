@@ -82,7 +82,7 @@ Source/evidence package:
 
 ## Versioning
 
-The current public release is `v0.3.1`.
+The current public release is `v0.3.2`.
 
 ## Evaluation status
 
