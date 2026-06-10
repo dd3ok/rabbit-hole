@@ -2,7 +2,10 @@
 
 ## [Unreleased]
 
-No unreleased changes.
+### Added
+
+- Documented runtime install and source/evidence package profiles to reduce model-accessible context without changing skill behavior.
+- Added eval rerun tiers, claim-scope rules, and evidence retention guidance to the A/B eval protocol.
 
 ## [0.3.1] - 2026-06-09
 

@@ -34,6 +34,35 @@ Without `rabbit-hole`, let the agent proceed under the baseline condition only. 
 
 Record commands, diffs, artifacts, and final answers immediately after each run. Do not fill result cells from expectation, preference, or plausibility; results must be measured from the actual run output.
 
+## Rerun Tiers
+
+Use the cheapest tier that supports the claim being made:
+
+- **Carry-forward:** for docs-only, release-note, typo, or packaging-profile changes that do not alter `SKILL.md`, trigger prompts, task prompts, rubrics, or client routing behavior. Do not rerun evals. State that the latest measured result was not rerun for this change.
+- **Smoke:** run a small canary set of hard trigger and output-quality cases after low-risk wording or packaging changes. Report this only as a smoke check, not as full precision, recall, or benchmark evidence.
+- **Delta:** run only changed prompts, changed rubrics, low-confidence cases, previous failures, disagreements, and a fixed audit sample. Report the changed scope explicitly.
+- **Full benchmark:** rerun the planned task set and judge policy when `SKILL.md` behavior, frontmatter `description`, eval protocol, prompt set, rubric, or client routing behavior changes materially.
+
+Recommended result fields for future iterations:
+
+- `eval_mode`: `carry_forward`, `smoke`, `delta`, or `full_benchmark`
+- `rerun_reason`: what changed and why this tier is enough
+- `carried_forward_from`: prior iteration id when evals are not rerun
+- `judge_policy`: number of judges and when secondary judging is used
+- `audit_sample_size`: fixed audit sample size for delta runs
+- `claim_scope`: what the result can and cannot support
+
+Do not claim full precision, recall, two-judge agreement, or broad benchmark improvement unless the run actually measured that scope.
+
+## Evidence Retention
+
+Keep enough raw evidence to audit the claim without re-running the eval:
+
+- Full benchmark or release-candidate runs should keep raw final outputs or raw judge outputs.
+- Smoke and delta runs may keep compact evidence blocks when there are no failures or disagreements.
+- Failures, judge disagreements, metric changes, and any broad release claim require raw outputs or equivalent directly inspectable evidence.
+- Do not delete prior raw evidence while README, CHANGELOG, or release notes claim it exists.
+
 ## Metrics
 
 Record:
